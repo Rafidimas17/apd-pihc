@@ -1,0 +1,14 @@
+onnx
+onnxruntime
+opencv-python
+numpy
+scikit-image
+scikit-learn
+faiss-cpu
+psycopg2-binary
+pydantic-settings
+ultralytics
+requests
+pycryptodome
+flask
+schedule

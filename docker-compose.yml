@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  face-recognition:
+    build: .
+    container_name: face-recognition-app
+    volumes:
+      - ./weights:/app/weights
+      - ./keys:/app/keys
+      - ./captures:/app/captures
+      - ./assets:/app/assets
+    env_file:
+      - .env
+    environment:
+      - DATABASE_LOCAL_HOST=${DATABASE_LOCAL_HOST}
+      - DATABASE_LOCAL_PORT=${DATABASE_LOCAL_PORT}
+      - DATABASE_LOCAL_NAME=${DATABASE_LOCAL_NAME}
+      - DATABASE_LOCAL_USER=${DATABASE_LOCAL_USER}
+      - DATABASE_LOCAL_PASSWORD=${DATABASE_LOCAL_PASSWORD}
+      - DATABASE_HOST_SERVER=${DATABASE_HOST_SERVER}
+      - DATABASE_PORT_SERVER=${DATABASE_PORT_SERVER}
+      - DATABASE_NAME_SERVER=${DATABASE_NAME_SERVER}
+      - DATABASE_USERNAME_SERVER=${DATABASE_USERNAME_SERVER}
+      - DATABASE_PASSWORD_SERVER=${DATABASE_PASSWORD_SERVER}
+    network_mode: host
+    restart: unless-stopped
+    command: python main.py --det-weight ./weights/det_10g.onnx --rec-weight ./weights/w600k_mbf.onnx --ppe-weight ./weights/best.pt --track-weight ./weights/yolov8n.pt --source assets/test.mp4

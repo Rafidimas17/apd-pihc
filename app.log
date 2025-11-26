@@ -1,0 +1,2246 @@
+2025-11-24 08:43:18 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 08:43:18 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 08:43:18 - root - INFO - Building face database from images...
+2025-11-24 08:43:18 - root - INFO - Added face for: Joey
+2025-11-24 08:43:18 - root - INFO - Added face for: Chandler
+2025-11-24 08:43:18 - root - INFO - Added face for: Ross
+2025-11-24 08:43:19 - root - INFO - Added face for: Phoebe
+2025-11-24 08:43:19 - root - INFO - Added face for: Rachel
+2025-11-24 08:43:19 - root - INFO - Added face for: Monica
+2025-11-24 08:43:19 - root - INFO - Face database saved with 6 faces
+2025-11-24 08:43:22 - root - INFO - Processed 15 frames.
+2025-11-24 08:45:11 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 08:45:11 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 08:45:12 - root - INFO - Loaded face database with 6 faces
+2025-11-24 08:45:12 - root - INFO - Loaded face database from disk.
+2025-11-24 08:45:14 - root - INFO - Processed 10 frames.
+2025-11-24 08:48:15 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 08:48:15 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 08:48:15 - root - INFO - Loaded face database with 6 faces
+2025-11-24 08:48:15 - root - INFO - Loaded face database from disk.
+2025-11-24 08:48:20 - root - INFO - Processed 28 frames.
+2025-11-24 09:09:24 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 09:09:24 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 09:09:24 - root - ERROR - Faces directory ./assets/faces does not exist
+2025-11-24 09:09:24 - root - INFO - Face registration test completed
+2025-11-24 09:09:51 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 09:09:51 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 09:09:51 - root - INFO - Database connection established
+2025-11-24 09:09:52 - root - INFO - Registered face: rafi (NIK: 123)
+2025-11-24 09:09:52 - root - INFO - Face database saved with 1 faces
+2025-11-24 09:09:52 - root - INFO - Face registration completed
+2025-11-24 09:09:52 - root - INFO - Database connection closed
+2025-11-24 09:09:52 - root - INFO - Face registration test completed
+2025-11-24 09:19:05 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 09:19:05 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 09:19:05 - root - INFO - Loaded face database with 1 faces
+2025-11-24 09:19:05 - root - INFO - Loaded face database from disk.
+2025-11-24 09:19:12 - root - INFO - Processed 19 frames.
+2025-11-24 09:19:17 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 09:19:17 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 09:19:17 - root - INFO - Loaded face database with 1 faces
+2025-11-24 09:19:17 - root - INFO - Loaded face database from disk.
+2025-11-24 09:19:19 - root - INFO - Processed 8 frames.
+2025-11-24 09:19:52 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 09:19:52 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 09:19:52 - root - INFO - Database connection established
+2025-11-24 09:19:53 - root - INFO - Registered face: rafi (NIK: 123)
+2025-11-24 09:19:53 - root - INFO - Face database saved with 1 faces
+2025-11-24 09:19:53 - root - INFO - Face registration completed
+2025-11-24 09:19:53 - root - INFO - Database connection closed
+2025-11-24 09:19:53 - root - INFO - Face registration test completed
+2025-11-24 09:23:30 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 09:23:30 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 09:23:30 - root - INFO - Database connection established
+2025-11-24 09:23:30 - root - INFO - Database connection closed
+2025-11-24 09:23:30 - root - ERROR - Failed to load face database from PostgreSQL: a bytes-like object is required, not 'NoneType'
+2025-11-24 09:23:30 - root - INFO - Building face database from images...
+2025-11-24 09:23:30 - root - INFO - Added face for: Joey
+2025-11-24 09:23:30 - root - INFO - Face database saved with 1 faces
+2025-11-24 09:23:43 - root - INFO - Processed 73 frames.
+2025-11-24 09:24:04 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 09:24:04 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 09:24:04 - root - INFO - Database connection established
+2025-11-24 09:24:04 - root - WARNING - Skipping NIK 90101009: embedding is None
+2025-11-24 09:24:04 - root - INFO - Loaded 1 faces from database
+2025-11-24 09:24:04 - root - INFO - Database connection closed
+2025-11-24 09:24:04 - root - INFO - Loaded face database from disk.
+2025-11-24 09:24:18 - root - INFO - Processed 68 frames.
+2025-11-24 09:26:06 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 09:26:06 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 09:26:06 - root - INFO - Database connection established
+2025-11-24 09:26:06 - root - WARNING - Skipping NIK 90101009: embedding is None
+2025-11-24 09:26:06 - root - INFO - Loaded 1 faces from database
+2025-11-24 09:26:06 - root - INFO - Database connection closed
+2025-11-24 09:26:06 - root - INFO - Loaded face database from disk.
+2025-11-24 09:26:17 - root - INFO - Processed 46 frames.
+2025-11-24 09:26:19 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 09:26:19 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 09:26:19 - root - INFO - Database connection established
+2025-11-24 09:26:19 - root - WARNING - Skipping NIK 90101009: embedding is None
+2025-11-24 09:26:19 - root - INFO - Loaded 1 faces from database
+2025-11-24 09:26:19 - root - INFO - Database connection closed
+2025-11-24 09:26:19 - root - INFO - Loaded face database from disk.
+2025-11-24 09:26:25 - root - INFO - Processed 32 frames.
+2025-11-24 09:28:27 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 09:28:27 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 09:28:27 - root - INFO - Database connection established
+2025-11-24 09:28:27 - root - WARNING - Skipping NIK 90101009: embedding is None
+2025-11-24 09:28:27 - root - INFO - Loaded 1 faces from database
+2025-11-24 09:28:27 - root - INFO - Database connection closed
+2025-11-24 09:28:27 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 09:28:37 - root - INFO - Processed 42 frames.
+2025-11-24 09:28:51 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 09:28:51 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 09:28:51 - root - INFO - Database connection established
+2025-11-24 09:28:51 - root - WARNING - Skipping NIK 90101009: embedding is None
+2025-11-24 09:28:51 - root - INFO - Loaded 1 faces from database
+2025-11-24 09:28:51 - root - INFO - Database connection closed
+2025-11-24 09:28:51 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 09:28:58 - root - INFO - Processed 40 frames.
+2025-11-24 09:34:56 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 09:34:56 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 09:34:57 - root - INFO - New RSA keys generated
+2025-11-24 09:34:57 - root - INFO - Database connection established
+2025-11-24 09:34:57 - root - INFO - Registered face (encrypted): rafi (NIK: 123)
+2025-11-24 09:34:57 - root - INFO - Face registration completed
+2025-11-24 09:34:57 - root - INFO - Database connection closed
+2025-11-24 09:34:57 - root - INFO - Face registration test completed
+2025-11-24 09:35:10 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 09:35:10 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 09:35:10 - root - INFO - RSA keys loaded successfully
+2025-11-24 09:35:10 - root - INFO - Database connection established
+2025-11-24 09:35:10 - root - WARNING - Skipping NIK 90101009: embedding is None
+2025-11-24 09:35:10 - root - INFO - Database connection closed
+2025-11-24 09:35:10 - root - ERROR - Failed to load face database from PostgreSQL: argument 'ciphertext': 'memoryview' object cannot be converted to 'PyBytes'
+2025-11-24 09:35:10 - root - WARNING - No faces found in database. Please register faces first.
+2025-11-24 09:35:19 - root - INFO - Processed 44 frames.
+2025-11-24 09:36:41 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 09:36:41 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 09:36:41 - root - INFO - RSA keys loaded successfully
+2025-11-24 09:36:41 - root - INFO - Database connection established
+2025-11-24 09:36:41 - root - WARNING - Skipping NIK 90101009: embedding is None
+2025-11-24 09:36:41 - root - INFO - Loaded 1 faces from database
+2025-11-24 09:36:41 - root - INFO - Database connection closed
+2025-11-24 09:36:41 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 09:36:50 - root - INFO - Processed 49 frames.
+2025-11-24 09:45:12 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 09:45:12 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 09:45:13 - root - INFO - RSA keys loaded successfully
+2025-11-24 09:45:13 - root - INFO - Database connection established
+2025-11-24 09:45:13 - root - INFO - Registered face (encrypted): rafi (NIK: 123)
+2025-11-24 09:45:13 - root - INFO - Face registration completed
+2025-11-24 09:45:13 - root - INFO - Database connection closed
+2025-11-24 09:45:13 - root - INFO - Face registration test completed
+2025-11-24 09:45:21 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 09:45:21 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 09:45:21 - root - INFO - RSA keys loaded successfully
+2025-11-24 09:45:21 - root - INFO - Database connection established
+2025-11-24 09:45:21 - root - INFO - Loaded 1 faces from database
+2025-11-24 09:45:21 - root - INFO - Database connection closed
+2025-11-24 09:45:21 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 09:45:28 - root - INFO - Processed 16 frames.
+2025-11-24 09:47:22 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 09:47:22 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 09:47:22 - root - INFO - RSA keys loaded successfully
+2025-11-24 09:47:22 - root - INFO - Database connection established
+2025-11-24 09:47:22 - root - INFO - Registered face (encrypted): rafi (NIK: 123)
+2025-11-24 09:47:22 - root - INFO - Face registration completed
+2025-11-24 09:47:22 - root - INFO - Database connection closed
+2025-11-24 09:47:22 - root - INFO - Face registration test completed
+2025-11-24 10:21:58 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 10:21:58 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 10:21:58 - root - INFO - RSA keys loaded successfully
+2025-11-24 10:21:58 - root - INFO - Database connection established
+2025-11-24 10:21:58 - root - INFO - Loaded 1 faces from database
+2025-11-24 10:21:58 - root - INFO - Database connection closed
+2025-11-24 10:21:58 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 10:22:11 - root - INFO - Processed 75 frames.
+2025-11-24 10:24:30 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 10:24:30 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 10:24:30 - root - INFO - Database connection established
+2025-11-24 10:24:30 - root - INFO - Database connection closed
+2025-11-24 10:24:30 - root - ERROR - Failed to load face database from PostgreSQL: 
+2025-11-24 10:24:30 - root - WARNING - No faces found in database. Please register faces first.
+2025-11-24 10:24:38 - root - INFO - Processed 45 frames.
+2025-11-24 10:25:00 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 10:25:00 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 10:25:00 - root - INFO - RSA keys loaded successfully
+2025-11-24 10:25:00 - root - INFO - Database connection established
+2025-11-24 10:25:00 - root - INFO - Loaded 1 faces from database
+2025-11-24 10:25:00 - root - INFO - Database connection closed
+2025-11-24 10:25:00 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 10:25:02 - root - INFO - Processed 10 frames.
+2025-11-24 10:25:43 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 10:25:43 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 10:27:28 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 10:27:28 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 10:27:28 - root - INFO - RSA keys loaded successfully
+2025-11-24 10:27:28 - root - INFO - Database connection established
+2025-11-24 10:27:28 - root - INFO - Loaded 1 faces from database
+2025-11-24 10:27:28 - root - INFO - Database connection closed
+2025-11-24 10:27:28 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 10:27:30 - root - INFO - Processed 11 frames.
+2025-11-24 10:27:51 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 10:27:51 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 10:28:13 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 10:28:13 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 10:28:17 - root - INFO - RSA keys loaded successfully
+2025-11-24 10:28:17 - root - INFO - Database connection established
+2025-11-24 10:28:17 - root - INFO - Loaded 1 faces from database
+2025-11-24 10:28:17 - root - INFO - Database connection closed
+2025-11-24 10:28:17 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:17 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:18 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - ERROR - Error in frame processing: 'Namespace' object has no attribute 'max_num'
+2025-11-24 10:28:19 - root - INFO - Processed 231 frames.
+2025-11-24 10:28:34 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 10:28:34 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 10:28:35 - root - INFO - RSA keys loaded successfully
+2025-11-24 10:28:35 - root - INFO - Database connection established
+2025-11-24 10:28:35 - root - INFO - Loaded 1 faces from database
+2025-11-24 10:28:35 - root - INFO - Database connection closed
+2025-11-24 10:28:35 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 10:28:36 - root - INFO - Processed 9 frames.
+2025-11-24 10:31:37 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 10:31:37 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 10:31:37 - root - INFO - RSA keys loaded successfully
+2025-11-24 10:32:16 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 10:32:16 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 10:32:16 - root - INFO - RSA keys loaded successfully
+2025-11-24 10:32:16 - root - ERROR - Failed to download image from URL https://storage.googleapis.com/lumen-oauth-storage/DataKaryawan/Foto/A000/000000.jpg: 403 Client Error: Forbidden for url: https://storage.googleapis.com/lumen-oauth-storage/DataKaryawan/Foto/A000/000000.jpg
+2025-11-24 10:32:16 - root - INFO - Face registration test completed
+2025-11-24 10:32:30 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 10:32:30 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 10:32:30 - root - INFO - RSA keys loaded successfully
+2025-11-24 10:32:31 - root - INFO - Database connection established
+2025-11-24 10:32:31 - root - INFO - Database connection closed
+2025-11-24 10:32:31 - root - INFO - Registered face from URL: rafi (NIK: 123)
+2025-11-24 10:32:31 - root - INFO - Face registration test completed
+2025-11-24 10:34:39 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 10:34:39 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 10:34:39 - root - INFO - RSA keys loaded successfully
+2025-11-24 10:34:39 - root - INFO - Database connection established
+2025-11-24 10:34:39 - root - INFO - Database connection closed
+2025-11-24 10:34:39 - root - ERROR - Failed to load face database from PostgreSQL: Ciphertext length must be equal to key size.
+2025-11-24 10:34:39 - root - WARNING - No faces found in database. Please register faces first.
+2025-11-24 10:34:39 - root - INFO - Processed 1 frames.
+2025-11-24 10:35:48 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 10:35:48 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 10:35:49 - root - INFO - RSA keys loaded successfully
+2025-11-24 10:35:49 - root - INFO - Database connection established
+2025-11-24 10:35:50 - root - INFO - Database connection closed
+2025-11-24 10:35:50 - root - INFO - Registered face from URL: rafi (NIK: 123)
+2025-11-24 10:35:50 - root - INFO - Face registration test completed
+2025-11-24 10:35:53 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 10:35:53 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 10:35:53 - root - INFO - RSA keys loaded successfully
+2025-11-24 10:35:53 - root - INFO - Database connection established
+2025-11-24 10:35:53 - root - INFO - Database connection closed
+2025-11-24 10:35:53 - root - ERROR - Failed to load face database from PostgreSQL: Ciphertext length must be equal to key size.
+2025-11-24 10:35:53 - root - WARNING - No faces found in database. Please register faces first.
+2025-11-24 10:35:53 - root - INFO - Processed 1 frames.
+2025-11-24 10:37:34 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 10:37:34 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 10:37:34 - root - INFO - Database connection established
+2025-11-24 10:37:34 - root - INFO - Loaded 1 faces from database
+2025-11-24 10:37:34 - root - INFO - Database connection closed
+2025-11-24 10:37:34 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 10:37:34 - root - INFO - Processed 1 frames.
+2025-11-24 10:38:34 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 10:38:34 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 10:38:34 - root - INFO - Database connection established
+2025-11-24 10:38:34 - root - INFO - Loaded 1 faces from database
+2025-11-24 10:38:34 - root - INFO - Database connection closed
+2025-11-24 10:38:34 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 10:38:40 - root - INFO - Processed 30 frames.
+2025-11-24 10:55:05 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 10:55:05 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 10:55:06 - root - INFO - Database connection established
+2025-11-24 10:55:06 - root - INFO - Database connection closed
+2025-11-24 10:55:06 - root - INFO - Registered face from URL: rafi (NIK: 123)
+2025-11-24 10:55:06 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 10:55:06 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 10:55:06 - root - INFO - Database connection established
+2025-11-24 10:55:06 - root - INFO - Loaded 1 faces from database
+2025-11-24 10:55:06 - root - INFO - Database connection closed
+2025-11-24 10:55:06 - root - INFO - Starting face synchronization...
+2025-11-24 10:55:06 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 10:55:06 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 10:55:06 - root - ERROR - Failed to fetch from external database: relation "faces" does not exist
+LINE 3:             FROM faces 
+                         ^
+
+2025-11-24 10:55:06 - root - WARNING - No faces found in external database
+2025-11-24 10:55:06 - root - INFO - All tests completed
+2025-11-24 10:55:38 - root - INFO - Starting face synchronization...
+2025-11-24 10:55:38 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 10:55:38 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 10:55:38 - root - ERROR - Failed to fetch from external database: relation "faces" does not exist
+LINE 3:             FROM faces 
+                         ^
+
+2025-11-24 10:55:38 - root - WARNING - No faces found in external database
+2025-11-24 10:56:00 - root - INFO - Starting face synchronization...
+2025-11-24 10:56:00 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 10:56:00 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 10:56:00 - root - INFO - Fetched 1 faces from external database
+2025-11-24 10:56:00 - root - INFO - Processing: Aldi Jatika Dwiputra (NIK: 901010011)
+2025-11-24 10:56:01 - root - INFO - Database connection established
+2025-11-24 10:56:01 - root - INFO - Database connection closed
+2025-11-24 10:56:01 - root - INFO - Registered face from URL: Aldi Jatika Dwiputra (NIK: 901010011)
+2025-11-24 10:56:01 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 10:56:12 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 10:56:12 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 10:56:12 - root - INFO - Database connection established
+2025-11-24 10:56:12 - root - INFO - Loaded 1 faces from database
+2025-11-24 10:56:12 - root - INFO - Database connection closed
+2025-11-24 10:56:12 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 10:56:13 - root - INFO - Processed 8 frames.
+2025-11-24 10:58:41 - root - INFO - Starting face synchronization...
+2025-11-24 10:58:41 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 10:58:41 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 10:58:41 - root - INFO - Fetched 1 faces from external database
+2025-11-24 10:58:41 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 10:58:42 - root - INFO - Database connection established
+2025-11-24 10:58:42 - root - INFO - Database connection closed
+2025-11-24 10:58:42 - root - INFO - Registered face from URL: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 10:58:42 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 10:58:52 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 10:58:52 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 10:58:52 - root - INFO - Database connection established
+2025-11-24 10:58:52 - root - INFO - Loaded 1 faces from database
+2025-11-24 10:58:52 - root - INFO - Database connection closed
+2025-11-24 10:58:52 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 10:58:58 - root - INFO - Processed 35 frames.
+2025-11-24 11:19:54 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 11:19:54 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 11:19:54 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-24 11:19:54 - root - INFO - Database connection established
+2025-11-24 11:19:54 - root - INFO - Loaded 1 faces from database
+2025-11-24 11:19:54 - root - INFO - Database connection closed
+2025-11-24 11:19:54 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 11:20:14 - root - INFO - Processed 55 frames.
+2025-11-24 11:32:58 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 11:32:58 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 11:32:58 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-24 11:32:58 - root - INFO - Database connection established
+2025-11-24 11:32:58 - root - INFO - Loaded 1 faces from database
+2025-11-24 11:32:58 - root - INFO - Database connection closed
+2025-11-24 11:32:58 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 11:33:06 - root - INFO - Processed 10 frames.
+2025-11-24 13:42:00 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 13:42:00 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 13:42:00 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-24 13:42:00 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-24 13:42:00 - root - INFO - Database connection established
+2025-11-24 13:42:00 - root - INFO - Loaded 1 faces from database
+2025-11-24 13:42:00 - root - INFO - Database connection closed
+2025-11-24 13:42:00 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 13:42:23 - root - INFO - Processed 51 frames.
+2025-11-24 13:48:24 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 13:48:24 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 13:48:24 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-24 13:48:24 - root - INFO - Database connection established
+2025-11-24 13:48:24 - root - INFO - Loaded 1 faces from database
+2025-11-24 13:48:24 - root - INFO - Database connection closed
+2025-11-24 13:48:24 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 13:48:28 - root - INFO - Processed 12 frames.
+2025-11-24 13:49:04 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 13:49:04 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 13:49:04 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-24 13:49:04 - root - INFO - Database connection established
+2025-11-24 13:49:04 - root - INFO - Loaded 1 faces from database
+2025-11-24 13:49:04 - root - INFO - Database connection closed
+2025-11-24 13:49:04 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 13:49:07 - root - INFO - Processed 8 frames.
+2025-11-24 13:50:01 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 13:50:01 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 13:50:01 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-24 13:50:01 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-24 13:50:01 - root - INFO - Database connection established
+2025-11-24 13:50:01 - root - INFO - Loaded 1 faces from database
+2025-11-24 13:50:01 - root - INFO - Database connection closed
+2025-11-24 13:50:01 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 13:50:10 - root - INFO - Processed 24 frames.
+2025-11-24 14:02:23 - root - INFO - Starting face synchronization...
+2025-11-24 14:02:23 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 14:02:23 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 14:02:23 - root - INFO - RSA keys loaded successfully
+2025-11-24 14:02:23 - root - INFO - Fetched 1 faces from external database
+2025-11-24 14:02:23 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 14:02:24 - root - INFO - Database connection established
+2025-11-24 14:02:24 - root - INFO - Database connection closed
+2025-11-24 14:02:24 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 14:02:24 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 14:02:33 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 14:02:33 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 14:02:33 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-24 14:02:33 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-24 14:02:33 - root - INFO - RSA keys loaded successfully
+2025-11-24 14:02:33 - root - INFO - Database connection established
+2025-11-24 14:02:33 - root - INFO - Loaded 1 faces from database
+2025-11-24 14:02:33 - root - INFO - Database connection closed
+2025-11-24 14:02:33 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 14:02:39 - root - INFO - Processed 16 frames.
+2025-11-24 14:14:54 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 14:14:54 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 14:14:54 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-24 14:14:54 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-24 14:14:54 - root - INFO - RSA keys loaded successfully
+2025-11-24 14:14:54 - root - INFO - Database connection established
+2025-11-24 14:14:54 - root - INFO - Loaded 1 faces from database
+2025-11-24 14:14:54 - root - INFO - Database connection closed
+2025-11-24 14:14:54 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 14:15:02 - root - INFO - Processed 11 frames.
+2025-11-24 14:24:53 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 14:24:53 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 14:24:54 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-24 14:24:54 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-24 14:24:54 - root - INFO - RSA keys loaded successfully
+2025-11-24 14:24:54 - root - INFO - Database connection established
+2025-11-24 14:24:54 - root - INFO - Loaded 1 faces from database
+2025-11-24 14:24:54 - root - INFO - Database connection closed
+2025-11-24 14:24:54 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 14:24:57 - root - INFO - Processed 7 frames.
+2025-11-24 14:25:06 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 14:25:06 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 14:25:06 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-24 14:25:06 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-24 14:25:06 - root - INFO - RSA keys loaded successfully
+2025-11-24 14:25:06 - root - INFO - Database connection established
+2025-11-24 14:25:06 - root - INFO - Loaded 1 faces from database
+2025-11-24 14:25:06 - root - INFO - Database connection closed
+2025-11-24 14:25:06 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 14:25:07 - root - INFO - Captured: ./captures/901010010_20251124_142507_f0.jpg
+2025-11-24 14:25:12 - root - INFO - Captured: ./captures/901010010_20251124_142512_f15.jpg
+2025-11-24 14:25:17 - root - INFO - Captured: ./captures/901010010_20251124_142517_f30.jpg
+2025-11-24 14:25:22 - root - INFO - Captured: ./captures/901010010_20251124_142522_f45.jpg
+2025-11-24 14:25:30 - root - INFO - Captured: ./captures/901010010_20251124_142530_f60.jpg
+2025-11-24 14:25:32 - root - INFO - Processed 65 frames.
+2025-11-24 14:27:01 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 14:27:01 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 14:27:01 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-24 14:27:01 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-24 14:27:01 - root - INFO - RSA keys loaded successfully
+2025-11-24 14:27:01 - root - INFO - Database connection established
+2025-11-24 14:27:01 - root - INFO - Loaded 1 faces from database
+2025-11-24 14:27:01 - root - INFO - Database connection closed
+2025-11-24 14:27:01 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 14:27:02 - root - INFO - Captured person: ./captures/901010010_20251124_142702_f0.jpg
+2025-11-24 14:27:07 - root - INFO - Captured person: ./captures/901010010_20251124_142707_f15.jpg
+2025-11-24 14:27:15 - root - INFO - Captured person: ./captures/901010010_20251124_142715_f30.jpg
+2025-11-24 14:27:16 - root - INFO - Processed 33 frames.
+2025-11-24 14:42:42 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 14:42:42 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 14:42:42 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-24 14:42:42 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-24 14:42:43 - root - INFO - RSA keys loaded successfully
+2025-11-24 14:42:43 - root - INFO - Database connection established
+2025-11-24 14:42:43 - root - INFO - Loaded 1 faces from database
+2025-11-24 14:42:43 - root - INFO - Database connection closed
+2025-11-24 14:42:43 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 14:42:44 - root - INFO - Captured person: ./captures/901010010_20251124_144244_f0.jpg
+2025-11-24 14:42:48 - root - INFO - Processed 10 frames.
+2025-11-24 15:11:23 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 15:11:23 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 15:11:23 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-24 15:11:24 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-24 15:11:24 - root - INFO - RSA keys loaded successfully
+2025-11-24 15:11:24 - root - INFO - Database connection established
+2025-11-24 15:11:24 - root - INFO - Loaded 1 faces from database
+2025-11-24 15:11:24 - root - INFO - Database connection closed
+2025-11-24 15:11:24 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 15:11:28 - root - INFO - Captured person: ./captures/901010010_20251124_151128_f0.jpg
+2025-11-24 15:11:37 - root - INFO - Processed 25 frames.
+2025-11-24 15:15:16 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 15:15:16 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 15:15:16 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-24 15:15:16 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-24 15:15:16 - root - INFO - RSA keys loaded successfully
+2025-11-24 15:15:16 - root - INFO - Database connection established
+2025-11-24 15:15:16 - root - INFO - Loaded 1 faces from database
+2025-11-24 15:15:16 - root - INFO - Database connection closed
+2025-11-24 15:15:16 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 15:15:17 - root - INFO - Captured person: ./captures/901010010_20251124_151517_f0.jpg
+2025-11-24 15:15:25 - root - INFO - Captured person: ./captures/901010010_20251124_151525_f15.jpg
+2025-11-24 15:15:31 - root - INFO - Captured person: ./captures/901010010_20251124_151531_f30.jpg
+2025-11-24 15:15:37 - root - INFO - Captured person: ./captures/901010010_20251124_151537_f45.jpg
+2025-11-24 15:15:44 - root - INFO - Captured person: ./captures/901010010_20251124_151544_f60.jpg
+2025-11-24 15:15:51 - root - INFO - Captured person: ./captures/901010010_20251124_151551_f75.jpg
+2025-11-24 15:16:02 - root - INFO - Captured person: ./captures/901010010_20251124_151602_f90.jpg
+2025-11-24 15:16:04 - root - INFO - Processed 94 frames.
+2025-11-24 15:20:40 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 15:20:40 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 15:20:40 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-24 15:20:40 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-24 15:20:41 - root - INFO - RSA keys loaded successfully
+2025-11-24 15:20:41 - root - INFO - Database connection established
+2025-11-24 15:20:41 - root - INFO - Loaded 1 faces from database
+2025-11-24 15:20:41 - root - INFO - Database connection closed
+2025-11-24 15:20:41 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 15:20:41 - root - INFO - Captured person: ./captures/901010010_20251124_152041_f0.jpg
+2025-11-24 15:20:47 - root - INFO - Captured person: ./captures/901010010_20251124_152047_f15.jpg
+2025-11-24 15:20:54 - root - INFO - Captured person: ./captures/901010010_20251124_152054_f30.jpg
+2025-11-24 15:21:01 - root - INFO - Captured person: ./captures/901010010_20251124_152101_f45.jpg
+2025-11-24 15:21:12 - root - INFO - Captured person: ./captures/901010010_20251124_152112_f60.jpg
+2025-11-24 15:21:19 - root - INFO - Captured person: ./captures/901010010_20251124_152119_f75.jpg
+2025-11-24 15:21:27 - root - INFO - Captured person: ./captures/901010010_20251124_152127_f90.jpg
+2025-11-24 15:21:30 - root - INFO - Processed 95 frames.
+2025-11-24 15:58:46 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 15:58:46 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 15:58:46 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-24 15:58:46 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-24 15:58:47 - root - INFO - RSA keys loaded successfully
+2025-11-24 15:58:47 - root - INFO - Database connection established
+2025-11-24 15:58:47 - root - INFO - Loaded 1 faces from database
+2025-11-24 15:58:47 - root - INFO - Database connection closed
+2025-11-24 15:58:47 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 15:58:47 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:48 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:48 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:48 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:49 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:49 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:49 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:50 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:50 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:50 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:51 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:51 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:52 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:52 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:52 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:53 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:53 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:53 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:54 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:54 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:54 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:55 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:55 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:55 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:56 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:56 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:56 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:57 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:57 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:57 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:58 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:58 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:58 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:59 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:59 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:59 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:58:59 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:59:00 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:59:00 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:59:00 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:59:01 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:59:01 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:59:01 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:59:02 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:59:02 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:59:02 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:59:03 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:59:03 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:59:03 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:59:04 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:59:04 - root - ERROR - Error in frame processing: 'class'
+2025-11-24 15:59:04 - root - INFO - Processed 50 frames.
+2025-11-24 15:59:59 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 15:59:59 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 15:59:59 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-24 15:59:59 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-24 15:59:59 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:00:00 - root - INFO - Database connection established
+2025-11-24 16:00:00 - root - INFO - Loaded 1 faces from database
+2025-11-24 16:00:00 - root - INFO - Database connection closed
+2025-11-24 16:00:00 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 16:00:00 - root - INFO - Captured person: ./captures/901010010_20251124_160000_f0.jpg
+2025-11-24 16:00:00 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160000_f0.jpg
+2025-11-24 16:00:00 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160000_f0.jpg
+2025-11-24 16:00:00 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160000_f1.jpg
+2025-11-24 16:00:00 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160000_f1.jpg
+2025-11-24 16:00:01 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160001_f2.jpg
+2025-11-24 16:00:01 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160001_f2.jpg
+2025-11-24 16:00:01 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160001_f3.jpg
+2025-11-24 16:00:01 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160001_f3.jpg
+2025-11-24 16:00:02 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160002_f4.jpg
+2025-11-24 16:00:02 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160002_f5.jpg
+2025-11-24 16:00:02 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160002_f5.jpg
+2025-11-24 16:00:02 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160002_f6.jpg
+2025-11-24 16:00:03 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160003_f7.jpg
+2025-11-24 16:00:03 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160003_f8.jpg
+2025-11-24 16:00:03 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160003_f9.jpg
+2025-11-24 16:00:04 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160004_f10.jpg
+2025-11-24 16:00:04 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160004_f11.jpg
+2025-11-24 16:00:04 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160004_f11.jpg
+2025-11-24 16:00:04 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160004_f12.jpg
+2025-11-24 16:00:04 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160004_f12.jpg
+2025-11-24 16:00:05 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160005_f13.jpg
+2025-11-24 16:00:05 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160005_f13.jpg
+2025-11-24 16:00:05 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160005_f14.jpg
+2025-11-24 16:00:05 - root - INFO - Captured person: ./captures/901010010_20251124_160005_f15.jpg
+2025-11-24 16:00:05 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160005_f15.jpg
+2025-11-24 16:00:05 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160005_f15.jpg
+2025-11-24 16:00:06 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160006_f16.jpg
+2025-11-24 16:00:06 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160006_f16.jpg
+2025-11-24 16:00:07 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160007_f17.jpg
+2025-11-24 16:00:07 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160007_f17.jpg
+2025-11-24 16:00:07 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160007_f18.jpg
+2025-11-24 16:00:07 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160007_f18.jpg
+2025-11-24 16:00:07 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160007_f19.jpg
+2025-11-24 16:00:07 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160007_f19.jpg
+2025-11-24 16:00:08 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160008_f20.jpg
+2025-11-24 16:00:08 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160008_f20.jpg
+2025-11-24 16:00:08 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160008_f21.jpg
+2025-11-24 16:00:08 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160008_f21.jpg
+2025-11-24 16:00:08 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160008_f22.jpg
+2025-11-24 16:00:08 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160008_f22.jpg
+2025-11-24 16:00:09 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160009_f23.jpg
+2025-11-24 16:00:09 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160009_f23.jpg
+2025-11-24 16:00:09 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160009_f24.jpg
+2025-11-24 16:00:09 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160009_f24.jpg
+2025-11-24 16:00:10 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160010_f25.jpg
+2025-11-24 16:00:10 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160010_f25.jpg
+2025-11-24 16:00:10 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160010_f26.jpg
+2025-11-24 16:00:10 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160010_f26.jpg
+2025-11-24 16:00:10 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160010_f27.jpg
+2025-11-24 16:00:10 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160010_f27.jpg
+2025-11-24 16:00:11 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160011_f28.jpg
+2025-11-24 16:00:11 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160011_f29.jpg
+2025-11-24 16:00:11 - root - INFO - Captured person: ./captures/901010010_20251124_160011_f30.jpg
+2025-11-24 16:00:11 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160011_f30.jpg
+2025-11-24 16:00:11 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160011_f30.jpg
+2025-11-24 16:00:12 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160012_f31.jpg
+2025-11-24 16:00:12 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160012_f31.jpg
+2025-11-24 16:00:12 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160012_f32.jpg
+2025-11-24 16:00:13 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160013_f33.jpg
+2025-11-24 16:00:13 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160013_f34.jpg
+2025-11-24 16:00:13 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160013_f34.jpg
+2025-11-24 16:00:13 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160013_f35.jpg
+2025-11-24 16:00:14 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160014_f36.jpg
+2025-11-24 16:00:14 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160014_f37.jpg
+2025-11-24 16:00:15 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160015_f38.jpg
+2025-11-24 16:00:15 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160015_f39.jpg
+2025-11-24 16:00:15 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160015_f39.jpg
+2025-11-24 16:00:15 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160015_f40.jpg
+2025-11-24 16:00:16 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160016_f41.jpg
+2025-11-24 16:00:16 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160016_f42.jpg
+2025-11-24 16:00:16 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160016_f43.jpg
+2025-11-24 16:00:17 - root - INFO - Captured unknown person: ./captures/Unknown_20251124_160017_f44.jpg
+2025-11-24 16:00:17 - root - INFO - Processed 44 frames.
+2025-11-24 16:03:18 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:03:18 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:03:18 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-24 16:03:18 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-24 16:03:18 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:03:18 - root - INFO - Database connection established
+2025-11-24 16:03:18 - root - INFO - Loaded 1 faces from database
+2025-11-24 16:03:18 - root - INFO - Database connection closed
+2025-11-24 16:03:18 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 16:03:19 - root - INFO - Captured person: ./captures/901010010_ID1_20251124_160319.jpg
+2025-11-24 16:03:19 - root - INFO - Captured unknown person: ./captures/Unknown_ID2_20251124_160319.jpg
+2025-11-24 16:03:19 - root - INFO - Captured unknown person: ./captures/Unknown_ID3_20251124_160319.jpg
+2025-11-24 16:05:15 - root - INFO - Processed 255 frames.
+2025-11-24 16:13:50 - root - INFO - Starting face synchronization...
+2025-11-24 16:13:50 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:13:50 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:13:51 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:13:51 - root - WARNING - PCA model not found. Run train_pca.py first or compression will fail.
+2025-11-24 16:13:51 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:13:51 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:13:51 - root - ERROR - Error processing image from URL https://storage.googleapis.com/lumen-oauth-storage/DataKaryawan/Foto/A000/901010010.jpg: PCA not fitted. Call fit() first.
+2025-11-24 16:13:51 - root - INFO - Synchronization completed: 0 success, 1 failed
+2025-11-24 16:14:32 - root - INFO - Starting PCA training...
+2025-11-24 16:14:32 - root - INFO - Database connection established
+2025-11-24 16:14:32 - root - ERROR - No faces found in database
+2025-11-24 16:14:32 - root - INFO - Database connection closed
+2025-11-24 16:14:41 - root - INFO - Starting face synchronization...
+2025-11-24 16:14:41 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:14:41 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:14:41 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:14:41 - root - WARNING - PCA model not found. Run train_pca.py first or compression will fail.
+2025-11-24 16:14:41 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:14:41 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:14:41 - root - ERROR - PCA model not fitted. Run train_pca.py first.
+2025-11-24 16:14:41 - root - INFO - Synchronization completed: 0 success, 1 failed
+2025-11-24 16:14:53 - root - INFO - Starting PCA training...
+2025-11-24 16:14:53 - root - INFO - Database connection established
+2025-11-24 16:14:53 - root - ERROR - No faces found in database
+2025-11-24 16:14:53 - root - INFO - Database connection closed
+2025-11-24 16:16:14 - root - INFO - Starting face synchronization...
+2025-11-24 16:16:14 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:16:14 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:16:17 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:16:17 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:16:17 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:16:18 - root - INFO - Database connection established
+2025-11-24 16:16:18 - root - INFO - Database connection closed
+2025-11-24 16:16:18 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:16:18 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:16:52 - root - INFO - Starting face synchronization...
+2025-11-24 16:16:52 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:16:52 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:16:52 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:16:53 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:16:53 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:16:53 - root - INFO - Database connection established
+2025-11-24 16:16:53 - root - INFO - Database connection closed
+2025-11-24 16:16:53 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:16:53 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:17:42 - root - INFO - Starting face synchronization...
+2025-11-24 16:17:42 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:17:42 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:17:42 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:17:43 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:17:43 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:17:43 - root - INFO - Database connection established
+2025-11-24 16:17:43 - root - INFO - Database connection closed
+2025-11-24 16:17:43 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:17:43 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:17:44 - root - INFO - Starting face synchronization...
+2025-11-24 16:17:44 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:17:44 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:17:45 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:17:45 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:17:45 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:17:45 - root - INFO - Database connection established
+2025-11-24 16:17:45 - root - INFO - Database connection closed
+2025-11-24 16:17:45 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:17:45 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:17:46 - root - INFO - Starting face synchronization...
+2025-11-24 16:17:47 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:17:47 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:17:47 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:17:47 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:17:47 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:17:47 - root - INFO - Database connection established
+2025-11-24 16:17:47 - root - INFO - Database connection closed
+2025-11-24 16:17:47 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:17:47 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:17:49 - root - INFO - Starting face synchronization...
+2025-11-24 16:17:49 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:17:49 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:17:49 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:17:49 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:17:49 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:17:50 - root - INFO - Database connection established
+2025-11-24 16:17:50 - root - INFO - Database connection closed
+2025-11-24 16:17:50 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:17:50 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:17:51 - root - INFO - Starting face synchronization...
+2025-11-24 16:17:51 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:17:51 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:17:51 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:17:52 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:17:52 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:17:52 - root - INFO - Database connection established
+2025-11-24 16:17:52 - root - INFO - Database connection closed
+2025-11-24 16:17:52 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:17:52 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:18:48 - root - INFO - Starting face synchronization...
+2025-11-24 16:18:48 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:18:48 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:18:48 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:18:48 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:18:48 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:18:49 - root - INFO - Database connection established
+2025-11-24 16:18:49 - root - INFO - Database connection closed
+2025-11-24 16:18:49 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:18:49 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:18:52 - root - INFO - Starting face synchronization...
+2025-11-24 16:18:52 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:18:52 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:18:52 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:18:52 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:18:52 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:18:52 - root - INFO - Database connection established
+2025-11-24 16:18:52 - root - INFO - Database connection closed
+2025-11-24 16:18:52 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:18:52 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:19:04 - root - INFO - Starting face synchronization...
+2025-11-24 16:19:04 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:19:04 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:19:05 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:19:05 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:19:05 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:05 - root - INFO - Database connection established
+2025-11-24 16:19:05 - root - INFO - Database connection closed
+2025-11-24 16:19:05 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:05 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:19:06 - root - INFO - Starting face synchronization...
+2025-11-24 16:19:06 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:19:06 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:19:07 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:19:07 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:19:07 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:07 - root - INFO - Database connection established
+2025-11-24 16:19:07 - root - INFO - Database connection closed
+2025-11-24 16:19:07 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:07 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:19:11 - root - INFO - Starting face synchronization...
+2025-11-24 16:19:11 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:19:11 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:19:12 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:19:12 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:19:12 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:12 - root - INFO - Database connection established
+2025-11-24 16:19:12 - root - INFO - Database connection closed
+2025-11-24 16:19:12 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:12 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:19:14 - root - INFO - Starting face synchronization...
+2025-11-24 16:19:14 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:19:14 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:19:14 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:19:14 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:19:14 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:15 - root - INFO - Database connection established
+2025-11-24 16:19:15 - root - INFO - Database connection closed
+2025-11-24 16:19:15 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:15 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:19:16 - root - INFO - Starting face synchronization...
+2025-11-24 16:19:16 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:19:16 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:19:16 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:19:16 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:19:16 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:17 - root - INFO - Database connection established
+2025-11-24 16:19:17 - root - INFO - Database connection closed
+2025-11-24 16:19:17 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:17 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:19:18 - root - INFO - Starting face synchronization...
+2025-11-24 16:19:19 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:19:19 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:19:19 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:19:19 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:19:19 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:20 - root - INFO - Database connection established
+2025-11-24 16:19:20 - root - INFO - Database connection closed
+2025-11-24 16:19:20 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:20 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:19:21 - root - INFO - Starting face synchronization...
+2025-11-24 16:19:21 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:19:21 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:19:22 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:19:22 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:19:22 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:23 - root - INFO - Database connection established
+2025-11-24 16:19:23 - root - INFO - Database connection closed
+2025-11-24 16:19:23 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:23 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:19:24 - root - INFO - Starting face synchronization...
+2025-11-24 16:19:24 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:19:24 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:19:24 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:19:24 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:19:24 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:25 - root - INFO - Database connection established
+2025-11-24 16:19:25 - root - INFO - Database connection closed
+2025-11-24 16:19:25 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:25 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:19:26 - root - INFO - Starting face synchronization...
+2025-11-24 16:19:27 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:19:27 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:19:27 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:19:27 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:19:27 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:28 - root - INFO - Database connection established
+2025-11-24 16:19:28 - root - INFO - Database connection closed
+2025-11-24 16:19:28 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:28 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:19:29 - root - INFO - Starting face synchronization...
+2025-11-24 16:19:29 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:19:29 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:19:29 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:19:29 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:19:29 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:30 - root - INFO - Database connection established
+2025-11-24 16:19:30 - root - INFO - Database connection closed
+2025-11-24 16:19:30 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:30 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:19:32 - root - INFO - Starting face synchronization...
+2025-11-24 16:19:32 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:19:32 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:19:32 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:19:32 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:19:32 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:33 - root - INFO - Database connection established
+2025-11-24 16:19:33 - root - INFO - Database connection closed
+2025-11-24 16:19:33 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:33 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:19:34 - root - INFO - Starting face synchronization...
+2025-11-24 16:19:34 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:19:35 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:19:35 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:19:35 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:19:35 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:35 - root - INFO - Database connection established
+2025-11-24 16:19:35 - root - INFO - Database connection closed
+2025-11-24 16:19:35 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:35 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:19:37 - root - INFO - Starting face synchronization...
+2025-11-24 16:19:37 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:19:37 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:19:37 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:19:37 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:19:37 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:38 - root - INFO - Database connection established
+2025-11-24 16:19:38 - root - INFO - Database connection closed
+2025-11-24 16:19:38 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:38 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:19:56 - root - INFO - Starting face synchronization...
+2025-11-24 16:19:56 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:19:56 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:19:57 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:19:57 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:19:57 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:57 - root - INFO - Database connection established
+2025-11-24 16:19:57 - root - INFO - Database connection closed
+2025-11-24 16:19:57 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:19:57 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:20:01 - root - INFO - Starting face synchronization...
+2025-11-24 16:20:01 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:20:01 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:20:01 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:20:01 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:20:01 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:20:02 - root - INFO - Database connection established
+2025-11-24 16:20:02 - root - INFO - Database connection closed
+2025-11-24 16:20:02 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:20:02 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:20:58 - root - INFO - Starting face synchronization...
+2025-11-24 16:20:58 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:20:58 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:20:58 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:20:58 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:20:58 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:20:59 - root - INFO - Database connection established
+2025-11-24 16:20:59 - root - INFO - Database connection closed
+2025-11-24 16:20:59 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:20:59 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:21:00 - root - INFO - Starting face synchronization...
+2025-11-24 16:21:00 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:21:00 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:21:00 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:21:01 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:21:01 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:21:01 - root - INFO - Database connection established
+2025-11-24 16:21:01 - root - INFO - Database connection closed
+2025-11-24 16:21:01 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:21:01 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:26:52 - root - INFO - Starting face synchronization...
+2025-11-24 16:26:52 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:26:52 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:26:52 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:26:53 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:26:53 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:26:53 - root - INFO - Database connection established
+2025-11-24 16:26:53 - root - INFO - Database connection closed
+2025-11-24 16:26:53 - root - INFO - Saved FAISS index with 1 faces
+2025-11-24 16:26:53 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:26:53 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:27:29 - root - INFO - Starting face synchronization...
+2025-11-24 16:27:29 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:27:29 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:27:29 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:27:29 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:27:29 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:27:30 - root - INFO - Database connection established
+2025-11-24 16:27:30 - root - INFO - Database connection closed
+2025-11-24 16:27:30 - root - INFO - Saved FAISS index with 1 faces
+2025-11-24 16:27:30 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:27:30 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:27:32 - root - INFO - Starting face synchronization...
+2025-11-24 16:27:32 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:27:32 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:27:32 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:27:33 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:27:33 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:27:33 - root - INFO - Database connection established
+2025-11-24 16:27:33 - root - INFO - Database connection closed
+2025-11-24 16:27:33 - root - INFO - Saved FAISS index with 1 faces
+2025-11-24 16:27:33 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:27:33 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:27:58 - root - INFO - Starting face synchronization...
+2025-11-24 16:27:58 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:27:58 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:27:58 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:27:58 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:27:58 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:27:59 - root - INFO - Database connection established
+2025-11-24 16:27:59 - root - INFO - Database connection closed
+2025-11-24 16:27:59 - root - INFO - Saved FAISS index with 1 faces
+2025-11-24 16:27:59 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:27:59 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:28:00 - root - INFO - Starting face synchronization...
+2025-11-24 16:28:00 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:28:00 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:28:00 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:28:01 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:28:01 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:28:01 - root - INFO - Database connection established
+2025-11-24 16:28:01 - root - INFO - Database connection closed
+2025-11-24 16:28:01 - root - INFO - Saved FAISS index with 1 faces
+2025-11-24 16:28:01 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:28:01 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:28:03 - root - INFO - Starting face synchronization...
+2025-11-24 16:28:03 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:28:03 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:28:03 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:28:03 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:28:03 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:28:04 - root - INFO - Database connection established
+2025-11-24 16:28:04 - root - INFO - Database connection closed
+2025-11-24 16:28:04 - root - INFO - Saved FAISS index with 1 faces
+2025-11-24 16:28:04 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:28:04 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:28:05 - root - INFO - Starting face synchronization...
+2025-11-24 16:28:05 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:28:05 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:28:05 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:28:06 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:28:06 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:28:06 - root - INFO - Database connection established
+2025-11-24 16:28:06 - root - INFO - Database connection closed
+2025-11-24 16:28:06 - root - INFO - Saved FAISS index with 1 faces
+2025-11-24 16:28:06 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:28:06 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:28:07 - root - INFO - Starting face synchronization...
+2025-11-24 16:28:08 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:28:08 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:28:08 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:28:08 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:28:08 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:28:08 - root - INFO - Database connection established
+2025-11-24 16:28:08 - root - INFO - Database connection closed
+2025-11-24 16:28:08 - root - INFO - Saved FAISS index with 1 faces
+2025-11-24 16:28:08 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:28:08 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:28:10 - root - INFO - Starting face synchronization...
+2025-11-24 16:28:10 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:28:10 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:28:10 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:28:10 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:28:10 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:28:11 - root - INFO - Database connection established
+2025-11-24 16:28:11 - root - INFO - Database connection closed
+2025-11-24 16:28:11 - root - INFO - Saved FAISS index with 1 faces
+2025-11-24 16:28:11 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:28:11 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:28:26 - root - INFO - Starting face synchronization...
+2025-11-24 16:28:26 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:28:26 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:28:26 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:28:29 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:28:29 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:28:29 - root - INFO - Database connection established
+2025-11-24 16:28:29 - root - INFO - Database connection closed
+2025-11-24 16:28:29 - root - INFO - Saved FAISS index with 1 faces
+2025-11-24 16:28:29 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:28:29 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:28:31 - root - INFO - Starting face synchronization...
+2025-11-24 16:28:31 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:28:31 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:28:31 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:28:31 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:28:31 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:28:32 - root - INFO - Database connection established
+2025-11-24 16:28:32 - root - INFO - Database connection closed
+2025-11-24 16:28:32 - root - INFO - Saved FAISS index with 1 faces
+2025-11-24 16:28:32 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:28:32 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:58:00 - root - INFO - Starting face synchronization...
+2025-11-24 16:58:01 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:58:01 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:58:01 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:58:01 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:58:01 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:58:01 - root - INFO - Database connection established
+2025-11-24 16:58:01 - root - INFO - Database connection closed
+2025-11-24 16:58:01 - root - INFO - Database connection established
+2025-11-24 16:58:01 - root - INFO - Database connection closed
+2025-11-24 16:58:01 - root - ERROR - Failed to save FAISS index: 
+2025-11-24 16:58:01 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:58:01 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:58:23 - root - INFO - Starting face synchronization...
+2025-11-24 16:58:23 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:58:23 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:58:24 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:58:24 - root - INFO - Fetched 1 faces from external database
+2025-11-24 16:58:24 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:58:24 - root - INFO - Database connection established
+2025-11-24 16:58:24 - root - INFO - Database connection closed
+2025-11-24 16:58:24 - root - INFO - Database connection established
+2025-11-24 16:58:24 - root - INFO - Database connection closed
+2025-11-24 16:58:24 - root - ERROR - Failed to save FAISS index: 
+2025-11-24 16:58:24 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 16:58:24 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 16:58:30 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 16:58:30 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 16:58:31 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-24 16:58:31 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-24 16:58:31 - root - INFO - RSA keys loaded successfully
+2025-11-24 16:58:31 - root - INFO - Database connection established
+2025-11-24 16:58:31 - root - INFO - Database connection closed
+2025-11-24 16:58:31 - root - ERROR - Failed to load face database from PostgreSQL: 
+2025-11-24 16:58:31 - root - WARNING - No faces found in database. Please register faces first.
+2025-11-24 16:58:31 - root - INFO - Captured unknown person: ./captures/Unknown_ID1_20251124_165831.jpg
+2025-11-24 16:58:31 - root - INFO - Captured unknown person: ./captures/Unknown_ID2_20251124_165831.jpg
+2025-11-24 16:58:31 - root - INFO - Captured unknown person: ./captures/Unknown_ID3_20251124_165831.jpg
+2025-11-24 16:58:41 - root - INFO - Processed 21 frames.
+2025-11-24 17:00:07 - root - INFO - Starting face synchronization...
+2025-11-24 17:00:07 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 17:00:07 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 17:00:07 - root - INFO - RSA keys loaded successfully
+2025-11-24 17:00:07 - root - INFO - Fetched 1 faces from external database
+2025-11-24 17:00:07 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 17:00:08 - root - INFO - Database connection established
+2025-11-24 17:00:08 - root - INFO - Database connection closed
+2025-11-24 17:00:08 - root - INFO - Database connection established
+2025-11-24 17:00:08 - root - INFO - Database connection closed
+2025-11-24 17:00:08 - root - ERROR - Failed to save FAISS index: 
+2025-11-24 17:00:08 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 17:00:08 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 17:01:11 - root - INFO - Starting face synchronization...
+2025-11-24 17:01:11 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 17:01:11 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 17:01:11 - root - INFO - RSA keys loaded successfully
+2025-11-24 17:01:12 - root - INFO - Fetched 1 faces from external database
+2025-11-24 17:01:12 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 17:01:12 - root - INFO - Database connection established
+2025-11-24 17:01:12 - root - INFO - Database connection closed
+2025-11-24 17:01:12 - root - INFO - Saved FAISS index with 1 faces
+2025-11-24 17:01:12 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-24 17:01:12 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-24 17:01:20 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 17:01:20 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 17:01:20 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-24 17:01:20 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-24 17:01:20 - root - INFO - RSA keys loaded successfully
+2025-11-24 17:01:21 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-24 17:01:21 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 17:01:21 - root - INFO - Captured person: ./captures/901010010_ID1_20251124_170121.jpg
+2025-11-24 17:01:21 - root - INFO - Captured unknown person: ./captures/Unknown_ID2_20251124_170121.jpg
+2025-11-24 17:01:21 - root - INFO - Captured unknown person: ./captures/Unknown_ID3_20251124_170121.jpg
+2025-11-24 17:01:23 - root - INFO - Processed 6 frames.
+2025-11-24 17:02:23 - root - INFO - Starting FAISS index rebuild...
+2025-11-24 17:02:24 - root - INFO - RSA keys loaded successfully
+2025-11-24 17:02:24 - root - INFO - Database connection established
+2025-11-24 17:02:24 - root - INFO - Database connection closed
+2025-11-24 17:02:24 - root - ERROR - Failed to rebuild FAISS index: 
+2025-11-24 17:02:24 - root - ERROR - Failed to rebuild FAISS index
+2025-11-24 17:14:33 - root - INFO - Starting FAISS index rebuild...
+2025-11-24 17:14:34 - root - INFO - RSA keys loaded successfully
+2025-11-24 17:14:34 - root - INFO - Database connection established
+2025-11-24 17:14:34 - root - INFO - Database connection closed
+2025-11-24 17:14:34 - root - ERROR - Failed to rebuild FAISS index: 
+2025-11-24 17:14:34 - root - ERROR - Traceback (most recent call last):
+  File "/home/codeblue/face-reidentification/database/face_db.py", line 284, in rebuild_index
+    new_index.add(np.array(embeddings, dtype=np.float32))
+  File "/home/codeblue/.pyenv/versions/3.10.12/lib/python3.10/site-packages/faiss/class_wrappers.py", line 237, in replacement_add
+    assert d == self.d
+AssertionError
+
+2025-11-24 17:14:34 - root - ERROR - Failed to rebuild FAISS index
+2025-11-24 17:15:12 - root - INFO - Starting FAISS index rebuild...
+2025-11-24 17:15:12 - root - INFO - RSA keys loaded successfully
+2025-11-24 17:15:12 - root - INFO - Database connection established
+2025-11-24 17:15:12 - root - ERROR - NIK 901010010: wrong embedding size 256, expected 512
+2025-11-24 17:15:12 - root - INFO - Rebuilt FAISS index with 0 active faces
+2025-11-24 17:15:12 - root - INFO - Saved FAISS index with 0 faces
+2025-11-24 17:15:12 - root - INFO - Database connection closed
+2025-11-24 17:15:12 - root - INFO - FAISS index rebuilt successfully
+2025-11-24 17:15:34 - root - INFO - Starting FAISS index rebuild...
+2025-11-24 17:15:35 - root - INFO - RSA keys loaded successfully
+2025-11-24 17:15:35 - root - INFO - Database connection established
+2025-11-24 17:15:35 - root - WARNING - No active faces to rebuild
+2025-11-24 17:15:35 - root - INFO - Database connection closed
+2025-11-24 17:15:35 - root - ERROR - Failed to rebuild FAISS index
+2025-11-24 17:15:45 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-24 17:15:45 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-24 17:15:45 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-24 17:15:45 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-24 17:15:46 - root - INFO - RSA keys loaded successfully
+2025-11-24 17:15:46 - root - INFO - Loaded FAISS index from file with 0 faces
+2025-11-24 17:15:46 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-24 17:15:46 - root - INFO - Captured unknown person: ./captures/Unknown_ID1_20251124_171546.jpg
+2025-11-24 17:15:46 - root - INFO - Captured unknown person: ./captures/Unknown_ID2_20251124_171546.jpg
+2025-11-24 17:15:46 - root - INFO - Captured unknown person: ./captures/Unknown_ID3_20251124_171546.jpg
+2025-11-24 17:15:48 - root - INFO - Processed 5 frames.
+2025-11-25 08:31:14 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 08:31:15 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 08:31:15 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 08:31:15 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-25 08:31:15 - root - INFO - RSA keys loaded successfully
+2025-11-25 08:31:15 - root - INFO - Loaded FAISS index from file with 0 faces
+2025-11-25 08:31:15 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-25 08:31:17 - root - INFO - Captured unknown person: ./captures/Unknown_ID1_20251125_083117.jpg
+2025-11-25 08:31:17 - root - INFO - Captured unknown person: ./captures/Unknown_ID2_20251125_083117.jpg
+2025-11-25 08:31:20 - root - INFO - Processed 8 frames.
+2025-11-25 08:31:28 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 08:31:28 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 08:31:28 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 08:31:28 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-25 08:31:28 - root - INFO - RSA keys loaded successfully
+2025-11-25 08:31:28 - root - INFO - Loaded FAISS index from file with 0 faces
+2025-11-25 08:31:28 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-25 08:31:29 - root - INFO - Captured unknown person: ./captures/Unknown_ID1_20251125_083129.jpg
+2025-11-25 08:31:29 - root - INFO - Captured unknown person: ./captures/Unknown_ID2_20251125_083129.jpg
+2025-11-25 08:31:29 - root - INFO - Captured unknown person: ./captures/Unknown_ID3_20251125_083129.jpg
+2025-11-25 08:31:30 - root - INFO - Processed 4 frames.
+2025-11-25 08:31:35 - root - INFO - Starting face synchronization...
+2025-11-25 08:31:35 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 08:31:35 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 08:31:35 - root - INFO - RSA keys loaded successfully
+2025-11-25 08:31:36 - root - INFO - Fetched 1 faces from external database
+2025-11-25 08:31:36 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-25 08:31:36 - root - INFO - Database connection established
+2025-11-25 08:31:36 - root - INFO - Database connection closed
+2025-11-25 08:31:36 - root - INFO - Saved FAISS index with 1 faces
+2025-11-25 08:31:36 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-25 08:31:36 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-25 08:31:44 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 08:31:44 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 08:31:44 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 08:31:45 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-25 08:31:45 - root - INFO - RSA keys loaded successfully
+2025-11-25 08:31:45 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 08:31:45 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-25 08:31:45 - root - INFO - Captured person: ./captures/901010010_ID1_20251125_083145.jpg
+2025-11-25 08:31:45 - root - INFO - Captured unknown person: ./captures/Unknown_ID2_20251125_083145.jpg
+2025-11-25 08:31:45 - root - INFO - Captured unknown person: ./captures/Unknown_ID3_20251125_083145.jpg
+2025-11-25 08:31:47 - root - INFO - Processed 4 frames.
+2025-11-25 08:46:14 - root - INFO - Starting face synchronization...
+2025-11-25 08:46:14 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 08:46:15 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 08:46:15 - root - INFO - RSA keys loaded successfully
+2025-11-25 08:46:15 - root - INFO - Fetched 1 faces from external database
+2025-11-25 08:46:15 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-25 08:46:15 - root - INFO - Database connection established
+2025-11-25 08:46:15 - root - INFO - Database connection closed
+2025-11-25 08:46:15 - root - INFO - Saved FAISS index with 1 faces
+2025-11-25 08:46:15 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-25 08:46:15 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-25 08:47:29 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 08:47:29 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 08:47:29 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 08:47:29 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-25 08:47:29 - root - INFO - RSA keys loaded successfully
+2025-11-25 08:47:29 - root - INFO - Loaded FAISS index from file with 2 faces
+2025-11-25 08:47:29 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-25 08:47:30 - root - INFO - Captured person: ./captures/901010010_ID1_20251125_084730.jpg
+2025-11-25 08:47:30 - root - INFO - Captured unknown person: ./captures/Unknown_ID2_20251125_084730.jpg
+2025-11-25 08:47:30 - root - INFO - Captured unknown person: ./captures/Unknown_ID3_20251125_084730.jpg
+2025-11-25 08:47:38 - root - INFO - Processed 24 frames.
+2025-11-25 08:47:52 - root - INFO - Starting FAISS index rebuild...
+2025-11-25 08:47:52 - root - INFO - RSA keys loaded successfully
+2025-11-25 08:47:52 - root - INFO - Database connection established
+2025-11-25 08:47:52 - root - ERROR - NIK 0000000: wrong embedding size 256, expected 512
+2025-11-25 08:47:52 - root - INFO - Rebuilt FAISS index with 0 active faces
+2025-11-25 08:47:52 - root - INFO - Saved FAISS index with 0 faces
+2025-11-25 08:47:52 - root - INFO - Database connection closed
+2025-11-25 08:47:52 - root - INFO - FAISS index rebuilt successfully
+2025-11-25 08:48:09 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 08:48:09 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 08:48:09 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 08:48:09 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-25 08:48:10 - root - INFO - RSA keys loaded successfully
+2025-11-25 08:48:10 - root - INFO - Loaded FAISS index from file with 0 faces
+2025-11-25 08:48:10 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-25 08:48:10 - root - INFO - Captured unknown person: ./captures/Unknown_ID1_20251125_084810.jpg
+2025-11-25 08:48:10 - root - INFO - Captured unknown person: ./captures/Unknown_ID2_20251125_084810.jpg
+2025-11-25 08:48:10 - root - INFO - Captured unknown person: ./captures/Unknown_ID3_20251125_084810.jpg
+2025-11-25 08:48:14 - root - INFO - Processed 11 frames.
+2025-11-25 08:49:31 - root - INFO - Starting FAISS index rebuild...
+2025-11-25 08:49:31 - root - INFO - RSA keys loaded successfully
+2025-11-25 08:49:32 - root - INFO - Database connection established
+2025-11-25 08:49:32 - root - WARNING - NIK 0000000: skipping compressed embedding (256D), needs regeneration
+2025-11-25 08:49:32 - root - INFO - Rebuilt FAISS index with 0 active faces
+2025-11-25 08:49:32 - root - INFO - Saved FAISS index with 0 faces
+2025-11-25 08:49:32 - root - INFO - Database connection closed
+2025-11-25 08:49:32 - root - INFO - FAISS index rebuilt successfully
+2025-11-25 08:49:42 - root - INFO - Starting FAISS index rebuild...
+2025-11-25 08:49:42 - root - INFO - RSA keys loaded successfully
+2025-11-25 08:49:42 - root - INFO - Database connection established
+2025-11-25 08:49:42 - root - WARNING - NIK 0000000: skipping compressed embedding (256D), needs regeneration
+2025-11-25 08:49:42 - root - INFO - Rebuilt FAISS index with 0 active faces
+2025-11-25 08:49:42 - root - INFO - Saved FAISS index with 0 faces
+2025-11-25 08:49:42 - root - INFO - Database connection closed
+2025-11-25 08:49:42 - root - INFO - FAISS index rebuilt successfully
+2025-11-25 08:49:46 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 08:49:46 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 08:49:46 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 08:49:46 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-25 08:49:46 - root - INFO - RSA keys loaded successfully
+2025-11-25 08:49:46 - root - INFO - Loaded FAISS index from file with 0 faces
+2025-11-25 08:49:46 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-25 08:49:47 - root - INFO - Captured unknown person: ./captures/Unknown_ID1_20251125_084947.jpg
+2025-11-25 08:49:47 - root - INFO - Captured unknown person: ./captures/Unknown_ID2_20251125_084947.jpg
+2025-11-25 08:49:47 - root - INFO - Captured unknown person: ./captures/Unknown_ID3_20251125_084947.jpg
+2025-11-25 08:49:48 - root - INFO - Processed 5 frames.
+2025-11-25 08:55:54 - root - INFO - Starting face synchronization...
+2025-11-25 08:55:54 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 08:55:54 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 08:55:54 - root - INFO - RSA keys loaded successfully
+2025-11-25 08:55:54 - root - INFO - Fetched 1 faces from external database
+2025-11-25 08:55:54 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-25 08:55:54 - root - INFO - Database connection established
+2025-11-25 08:55:54 - root - INFO - Database connection closed
+2025-11-25 08:55:54 - root - INFO - Saved FAISS index with 1 faces
+2025-11-25 08:55:54 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-25 08:55:55 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-25 08:55:58 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 08:55:58 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 08:55:58 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 08:55:58 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-25 08:55:58 - root - INFO - RSA keys loaded successfully
+2025-11-25 08:55:58 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 08:55:58 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-25 08:55:59 - root - INFO - Captured person: ./captures/901010010_ID1_20251125_085559.jpg
+2025-11-25 08:55:59 - root - INFO - Captured unknown person: ./captures/Unknown_ID2_20251125_085559.jpg
+2025-11-25 08:55:59 - root - INFO - Captured unknown person: ./captures/Unknown_ID3_20251125_085559.jpg
+2025-11-25 08:56:00 - root - INFO - Processed 5 frames.
+2025-11-25 09:03:04 - root - INFO - Starting FAISS index rebuild...
+2025-11-25 09:03:04 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:03:04 - root - INFO - Database connection established
+2025-11-25 09:03:04 - root - ERROR - NIK 0000000: unsupported embedding size 256, expected 512
+2025-11-25 09:03:04 - root - INFO - Rebuilt FAISS index with 0 active faces
+2025-11-25 09:03:04 - root - INFO - Saved FAISS index with 0 faces
+2025-11-25 09:03:04 - root - INFO - Database connection closed
+2025-11-25 09:03:04 - root - INFO - FAISS index rebuilt successfully
+2025-11-25 09:05:10 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 09:05:10 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 09:05:11 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 09:05:11 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-25 09:05:11 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:05:11 - root - ERROR - Failed to load FAISS index from file: Error in faiss::Index* faiss::read_index(IOReader*, int) at /project/third-party/faiss/faiss/impl/index_read.cpp:680: Error: 'ret == (1)' failed: read error in ./database/face_database/faiss_index.bin: 0 != 1 (Success)
+2025-11-25 09:05:11 - root - INFO - Database connection established
+2025-11-25 09:05:11 - root - WARNING - NIK 0000000: skipping old compressed embedding (256D), please re-register this face
+2025-11-25 09:05:11 - root - INFO - Database connection closed
+2025-11-25 09:05:11 - root - ERROR - Failed to load face database from PostgreSQL: not enough values to unpack (expected 2, got 1)
+2025-11-25 09:05:11 - root - WARNING - No faces found in database. Please register faces first.
+2025-11-25 09:05:14 - root - INFO - Captured unknown person: ./captures/Unknown_ID1_20251125_090514.jpg
+2025-11-25 09:05:14 - root - INFO - Captured unknown person: ./captures/Unknown_ID2_20251125_090514.jpg
+2025-11-25 09:05:14 - root - INFO - Captured unknown person: ./captures/Unknown_ID3_20251125_090514.jpg
+2025-11-25 09:05:16 - root - INFO - Processed 3 frames.
+2025-11-25 09:05:20 - root - INFO - Starting FAISS index rebuild...
+2025-11-25 09:05:21 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:05:21 - root - INFO - Database connection established
+2025-11-25 09:05:21 - root - WARNING - NIK 0000000: skipping old compressed embedding (256D), please re-register this face
+2025-11-25 09:05:21 - root - INFO - Rebuilt FAISS index with 0 active faces
+2025-11-25 09:05:21 - root - INFO - Saved FAISS index with 0 faces
+2025-11-25 09:05:21 - root - INFO - Database connection closed
+2025-11-25 09:05:21 - root - INFO - FAISS index rebuilt successfully
+2025-11-25 09:05:31 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 09:05:31 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 09:05:31 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 09:05:31 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-25 09:05:31 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:05:31 - root - INFO - Loaded FAISS index from file with 0 faces
+2025-11-25 09:05:31 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-25 09:05:32 - root - INFO - Captured unknown person: ./captures/Unknown_ID1_20251125_090532.jpg
+2025-11-25 09:05:32 - root - INFO - Captured unknown person: ./captures/Unknown_ID2_20251125_090532.jpg
+2025-11-25 09:05:32 - root - INFO - Captured unknown person: ./captures/Unknown_ID3_20251125_090532.jpg
+2025-11-25 09:05:34 - root - INFO - Processed 3 frames.
+2025-11-25 09:06:22 - root - INFO - Starting FAISS index rebuild...
+2025-11-25 09:06:22 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:06:22 - root - INFO - Database connection established
+2025-11-25 09:06:22 - root - WARNING - NIK 0000000: skipping old compressed embedding (256D), please re-register this face
+2025-11-25 09:06:22 - root - INFO - Rebuilt FAISS index with 0 active faces
+2025-11-25 09:06:22 - root - INFO - Saved FAISS index with 0 faces
+2025-11-25 09:06:22 - root - INFO - Database connection closed
+2025-11-25 09:06:22 - root - INFO - FAISS index rebuilt successfully
+2025-11-25 09:09:21 - root - INFO - Starting FAISS index rebuild...
+2025-11-25 09:09:21 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:09:21 - root - INFO - Database connection established
+2025-11-25 09:09:21 - root - WARNING - NIK 0000000: skipping old compressed embedding (256D), please re-register this face
+2025-11-25 09:09:21 - root - INFO - Rebuilt FAISS index with 0 active faces
+2025-11-25 09:09:21 - root - INFO - Saved FAISS index with 0 faces
+2025-11-25 09:09:21 - root - INFO - Database connection closed
+2025-11-25 09:09:21 - root - INFO - FAISS index rebuilt successfully
+2025-11-25 09:12:38 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 09:12:38 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 09:12:38 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 09:12:38 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-25 09:12:38 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:12:38 - root - INFO - Loaded FAISS index from file with 0 faces
+2025-11-25 09:12:38 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-25 09:12:39 - root - INFO - Captured unknown person: ./captures/Unknown_ID1_20251125_091239.jpg
+2025-11-25 09:12:39 - root - INFO - Captured unknown person: ./captures/Unknown_ID2_20251125_091239.jpg
+2025-11-25 09:12:39 - root - INFO - Captured unknown person: ./captures/Unknown_ID3_20251125_091239.jpg
+2025-11-25 09:12:40 - root - INFO - Processed 4 frames.
+2025-11-25 09:12:44 - root - INFO - Starting FAISS index rebuild...
+2025-11-25 09:12:44 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:12:44 - root - INFO - Database connection established
+2025-11-25 09:12:44 - root - INFO - Rebuilt FAISS index with 1 active faces
+2025-11-25 09:12:44 - root - INFO - Saved FAISS index with 1 faces
+2025-11-25 09:12:44 - root - INFO - Database connection closed
+2025-11-25 09:12:44 - root - INFO - FAISS index rebuilt successfully
+2025-11-25 09:12:55 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 09:12:55 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 09:12:55 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 09:12:55 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-25 09:12:55 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:12:55 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 09:12:55 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-25 09:12:56 - root - INFO - Captured unknown person: ./captures/Unknown_ID1_20251125_091256.jpg
+2025-11-25 09:12:56 - root - INFO - Captured unknown person: ./captures/Unknown_ID2_20251125_091256.jpg
+2025-11-25 09:12:56 - root - INFO - Captured unknown person: ./captures/Unknown_ID3_20251125_091256.jpg
+2025-11-25 09:13:00 - root - INFO - Processed 15 frames.
+2025-11-25 09:13:33 - root - INFO - Starting face synchronization...
+2025-11-25 09:13:33 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 09:13:33 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 09:13:33 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:13:33 - root - INFO - Fetched 1 faces from external database
+2025-11-25 09:13:33 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-25 09:13:34 - root - INFO - Database connection established
+2025-11-25 09:13:34 - root - INFO - Database connection closed
+2025-11-25 09:13:34 - root - INFO - Saved FAISS index with 1 faces
+2025-11-25 09:13:34 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-25 09:13:34 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-25 09:13:36 - root - INFO - Starting FAISS index rebuild...
+2025-11-25 09:13:36 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:13:36 - root - INFO - Database connection established
+2025-11-25 09:13:36 - root - INFO - Rebuilt FAISS index with 2 active faces
+2025-11-25 09:13:36 - root - INFO - Saved FAISS index with 2 faces
+2025-11-25 09:13:36 - root - INFO - Database connection closed
+2025-11-25 09:13:36 - root - INFO - FAISS index rebuilt successfully
+2025-11-25 09:13:41 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 09:13:41 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 09:13:41 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 09:13:41 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-25 09:13:41 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:13:41 - root - INFO - Loaded FAISS index from file with 2 faces
+2025-11-25 09:13:41 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-25 09:13:41 - root - INFO - Captured person: ./captures/901010010_ID1_20251125_091341.jpg
+2025-11-25 09:13:41 - root - INFO - Captured unknown person: ./captures/Unknown_ID2_20251125_091341.jpg
+2025-11-25 09:13:41 - root - INFO - Captured unknown person: ./captures/Unknown_ID3_20251125_091341.jpg
+2025-11-25 09:13:43 - root - INFO - Processed 4 frames.
+2025-11-25 09:16:37 - root - INFO - Starting FAISS index rebuild...
+2025-11-25 09:16:38 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:16:38 - root - INFO - Database connection established
+2025-11-25 09:16:38 - root - INFO - Rebuilt FAISS index with 1 active faces
+2025-11-25 09:16:38 - root - INFO - Saved FAISS index with 1 faces
+2025-11-25 09:16:38 - root - INFO - Database connection closed
+2025-11-25 09:16:38 - root - INFO - FAISS index rebuilt successfully
+2025-11-25 09:16:45 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 09:16:45 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 09:16:45 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 09:16:45 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-25 09:16:45 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:16:45 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 09:16:45 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-25 09:16:47 - root - INFO - Captured unknown person: ./captures/Unknown_ID1_20251125_091647.jpg
+2025-11-25 09:16:47 - root - INFO - Captured unknown person: ./captures/Unknown_ID2_20251125_091647.jpg
+2025-11-25 09:16:47 - root - INFO - Captured unknown person: ./captures/Unknown_ID3_20251125_091647.jpg
+2025-11-25 09:16:50 - root - INFO - Processed 5 frames.
+2025-11-25 09:17:29 - root - INFO - Starting face synchronization...
+2025-11-25 09:17:29 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 09:17:29 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 09:17:29 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:17:29 - root - INFO - Fetched 1 faces from external database
+2025-11-25 09:17:29 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-25 09:17:30 - root - INFO - Database connection established
+2025-11-25 09:17:30 - root - INFO - Database connection closed
+2025-11-25 09:17:30 - root - INFO - Saved FAISS index with 1 faces
+2025-11-25 09:17:30 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-25 09:17:30 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-25 09:17:33 - root - INFO - Starting FAISS index rebuild...
+2025-11-25 09:17:33 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:17:33 - root - INFO - Database connection established
+2025-11-25 09:17:33 - root - INFO - Rebuilt FAISS index with 2 active faces
+2025-11-25 09:17:33 - root - INFO - Saved FAISS index with 2 faces
+2025-11-25 09:17:33 - root - INFO - Database connection closed
+2025-11-25 09:17:33 - root - INFO - FAISS index rebuilt successfully
+2025-11-25 09:19:16 - root - INFO - Starting FAISS index rebuild...
+2025-11-25 09:19:17 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:19:17 - root - INFO - Database connection established
+2025-11-25 09:19:17 - root - INFO - Rebuilt FAISS index with 1 active faces
+2025-11-25 09:19:17 - root - INFO - Saved FAISS index with 1 faces
+2025-11-25 09:19:17 - root - INFO - Database connection closed
+2025-11-25 09:19:17 - root - INFO - FAISS index rebuilt successfully
+2025-11-25 09:19:28 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 09:19:28 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 09:19:29 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 09:19:29 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-25 09:19:29 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:19:29 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 09:19:29 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-25 09:19:29 - root - INFO - Captured person: ./captures/0000000_ID1_20251125_091929.jpg
+2025-11-25 09:19:29 - root - INFO - Captured unknown person: ./captures/Unknown_ID2_20251125_091929.jpg
+2025-11-25 09:19:29 - root - INFO - Captured unknown person: ./captures/Unknown_ID3_20251125_091929.jpg
+2025-11-25 09:19:37 - root - INFO - Processed 25 frames.
+2025-11-25 09:20:13 - root - INFO - Starting FAISS index rebuild...
+2025-11-25 09:20:13 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:20:13 - root - INFO - Database connection established
+2025-11-25 09:20:13 - root - WARNING - No active faces to rebuild
+2025-11-25 09:20:13 - root - INFO - Database connection closed
+2025-11-25 09:20:13 - root - ERROR - Failed to rebuild FAISS index
+2025-11-25 09:20:18 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 09:20:18 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 09:20:18 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 09:20:18 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-25 09:20:18 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:20:18 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 09:20:18 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-25 09:20:19 - root - INFO - Captured person: ./captures/0000000_ID1_20251125_092019.jpg
+2025-11-25 09:20:19 - root - INFO - Captured unknown person: ./captures/Unknown_ID2_20251125_092019.jpg
+2025-11-25 09:20:19 - root - INFO - Captured unknown person: ./captures/Unknown_ID3_20251125_092019.jpg
+2025-11-25 09:20:21 - root - INFO - Processed 4 frames.
+2025-11-25 09:22:05 - root - INFO - Starting FAISS index rebuild...
+2025-11-25 09:22:05 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:22:05 - root - INFO - Database connection established
+2025-11-25 09:22:05 - root - WARNING - No active faces to rebuild
+2025-11-25 09:22:05 - root - INFO - Cleared FAISS index and deleted files
+2025-11-25 09:22:05 - root - INFO - Database connection closed
+2025-11-25 09:22:05 - root - INFO - FAISS index rebuilt successfully
+2025-11-25 09:22:11 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 09:22:11 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 09:22:11 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 09:22:11 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-25 09:22:11 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:22:12 - root - INFO - Database connection established
+2025-11-25 09:22:12 - root - WARNING - No faces found in database
+2025-11-25 09:22:12 - root - INFO - Database connection closed
+2025-11-25 09:22:12 - root - WARNING - No faces found in database. Please register faces first.
+2025-11-25 09:22:12 - root - INFO - Captured unknown person: ./captures/Unknown_ID1_20251125_092212.jpg
+2025-11-25 09:22:12 - root - INFO - Captured unknown person: ./captures/Unknown_ID2_20251125_092212.jpg
+2025-11-25 09:22:12 - root - INFO - Captured unknown person: ./captures/Unknown_ID3_20251125_092212.jpg
+2025-11-25 09:22:13 - root - INFO - Processed 3 frames.
+2025-11-25 09:22:17 - root - INFO - Starting face synchronization...
+2025-11-25 09:22:17 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 09:22:17 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 09:22:17 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:22:17 - root - INFO - Fetched 1 faces from external database
+2025-11-25 09:22:17 - root - INFO - Processing: Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-25 09:22:18 - root - INFO - Database connection established
+2025-11-25 09:22:18 - root - INFO - Database connection closed
+2025-11-25 09:22:18 - root - INFO - Saved FAISS index with 1 faces
+2025-11-25 09:22:18 - root - INFO - Registered face from URL (encrypted): Rafi Dimas Ariyanto (NIK: 901010010)
+2025-11-25 09:22:18 - root - INFO - Synchronization completed: 1 success, 0 failed
+2025-11-25 09:22:21 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 09:22:21 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 09:22:21 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 09:22:21 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-25 09:22:21 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:22:21 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 09:22:21 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-25 09:22:22 - root - INFO - Captured person: ./captures/901010010_ID1_20251125_092222.jpg
+2025-11-25 09:22:22 - root - INFO - Captured unknown person: ./captures/Unknown_ID2_20251125_092222.jpg
+2025-11-25 09:22:22 - root - INFO - Captured unknown person: ./captures/Unknown_ID3_20251125_092222.jpg
+2025-11-25 09:22:26 - root - INFO - Processed 3 frames.
+2025-11-25 09:22:39 - root - INFO - Starting FAISS index rebuild...
+2025-11-25 09:22:39 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:22:39 - root - INFO - Database connection established
+2025-11-25 09:22:39 - root - WARNING - No active faces to rebuild
+2025-11-25 09:22:39 - root - INFO - Cleared FAISS index and deleted files
+2025-11-25 09:22:39 - root - INFO - Database connection closed
+2025-11-25 09:22:39 - root - INFO - FAISS index rebuilt successfully
+2025-11-25 09:22:43 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 09:22:43 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 09:22:43 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 09:22:43 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-25 09:22:43 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:22:43 - root - INFO - Database connection established
+2025-11-25 09:22:43 - root - WARNING - No faces found in database
+2025-11-25 09:22:43 - root - INFO - Database connection closed
+2025-11-25 09:22:43 - root - WARNING - No faces found in database. Please register faces first.
+2025-11-25 09:22:44 - root - INFO - Captured unknown person: ./captures/Unknown_ID1_20251125_092244.jpg
+2025-11-25 09:22:44 - root - INFO - Captured unknown person: ./captures/Unknown_ID2_20251125_092244.jpg
+2025-11-25 09:22:44 - root - INFO - Captured unknown person: ./captures/Unknown_ID3_20251125_092244.jpg
+2025-11-25 09:22:45 - root - INFO - Processed 3 frames.
+2025-11-25 09:22:53 - root - INFO - Starting FAISS index rebuild...
+2025-11-25 09:22:54 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:22:54 - root - INFO - Database connection established
+2025-11-25 09:22:54 - root - INFO - Rebuilt FAISS index with 1 active faces
+2025-11-25 09:22:54 - root - INFO - Saved FAISS index with 1 faces
+2025-11-25 09:22:54 - root - INFO - Database connection closed
+2025-11-25 09:22:54 - root - INFO - FAISS index rebuilt successfully
+2025-11-25 09:22:57 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 09:22:57 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 09:22:57 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 09:22:57 - root - INFO - Person tracker initialized: ./weights/yolov8n.pt
+2025-11-25 09:22:57 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:22:57 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 09:22:57 - root - INFO - Loaded face database from PostgreSQL.
+2025-11-25 09:23:01 - root - INFO - Captured person: ./captures/0000000_ID1_20251125_092301.jpg
+2025-11-25 09:23:01 - root - INFO - Captured unknown person: ./captures/Unknown_ID2_20251125_092301.jpg
+2025-11-25 09:23:01 - root - INFO - Captured unknown person: ./captures/Unknown_ID3_20251125_092301.jpg
+2025-11-25 09:23:03 - root - INFO - Processed 4 frames.
+2025-11-25 09:32:07 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 09:32:07 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 09:32:07 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:32:07 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 09:32:07 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:32:08 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:32:08 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 09:32:08 - root - INFO - Scheduler started: rebuild every 5 minutes, sync at 00:00
+2025-11-25 09:32:08 - root - INFO - Starting Flask API on port 1234...
+2025-11-25 09:32:08 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:1234
+ * Running on http://172.22.245.217:1234
+2025-11-25 09:32:08 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-25 09:33:52 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 09:33:53 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 09:33:53 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:33:53 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 09:33:53 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:33:53 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:33:53 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 09:33:53 - root - INFO - Scheduler started: rebuild every 5 minutes, sync at 00:00
+2025-11-25 09:33:53 - root - INFO - Starting Flask API on port 1234...
+2025-11-25 09:33:53 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:1234
+ * Running on http://172.22.245.217:1234
+2025-11-25 09:33:53 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-25 09:38:54 - root - INFO - Running scheduled rebuild index...
+2025-11-25 09:38:54 - root - INFO - Database connection established
+2025-11-25 09:38:54 - root - INFO - Rebuilt FAISS index with 1 active faces
+2025-11-25 09:38:54 - root - INFO - Saved FAISS index with 1 faces
+2025-11-25 09:38:54 - root - INFO - Database connection closed
+2025-11-25 09:38:54 - root - INFO - Scheduled rebuild completed successfully
+2025-11-25 09:43:55 - root - INFO - Running scheduled rebuild index...
+2025-11-25 09:43:55 - root - INFO - Database connection established
+2025-11-25 09:43:55 - root - INFO - Rebuilt FAISS index with 1 active faces
+2025-11-25 09:43:55 - root - INFO - Saved FAISS index with 1 faces
+2025-11-25 09:43:55 - root - INFO - Database connection closed
+2025-11-25 09:43:55 - root - INFO - Scheduled rebuild completed successfully
+2025-11-25 09:44:50 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 09:44:50 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 09:44:50 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:44:50 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 09:44:50 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:45:02 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:45:02 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 09:45:02 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 09:45:02 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 09:45:02 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 09:45:02 - root - INFO - Database connection established
+2025-11-25 09:45:02 - root - INFO - Starting 1 video streams...
+2025-11-25 09:45:02 - root - INFO - Starting stream for device 1: Main Area
+2025-11-25 09:45:02 - root - INFO - Database connection closed
+2025-11-25 09:45:02 - root - INFO - Scheduler started: rebuild every 5 minutes, sync at 00:00
+2025-11-25 09:45:02 - root - INFO - Starting Flask API on port 1234...
+2025-11-25 09:45:02 - root - INFO - Starting video display...
+2025-11-25 09:45:02 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:1234
+ * Running on http://172.22.245.217:1234
+2025-11-25 09:45:02 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-25 09:45:27 - root - INFO - Stopping video display...
+2025-11-25 09:46:07 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 09:46:07 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 09:46:07 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:46:07 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 09:46:07 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:46:09 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:46:09 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 09:46:09 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 09:46:09 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 09:46:09 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 09:46:09 - root - INFO - Database connection established
+2025-11-25 09:46:09 - root - INFO - Starting 1 video streams...
+2025-11-25 09:46:09 - root - INFO - Starting stream for device 1: Main Area
+2025-11-25 09:46:09 - root - INFO - Database connection closed
+2025-11-25 09:46:09 - root - INFO - Scheduler started: rebuild every 5 minutes, sync at 00:00
+2025-11-25 09:46:09 - root - INFO - Starting Flask API on port 1234...
+2025-11-25 09:46:09 - root - INFO - Starting video display...
+2025-11-25 09:46:09 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:1234
+ * Running on http://172.22.245.217:1234
+2025-11-25 09:46:09 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-25 09:46:25 - root - INFO - Stopping video display...
+2025-11-25 09:51:30 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 09:51:30 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 09:51:30 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:51:30 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 09:51:31 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:51:32 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:51:32 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 09:51:32 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 09:51:32 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 09:51:32 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 09:51:32 - root - INFO - Database connection established
+2025-11-25 09:51:32 - root - INFO - Starting 1 video streams...
+2025-11-25 09:51:32 - root - INFO - Starting stream for device 1: Main Area
+2025-11-25 09:51:32 - root - INFO - Database connection closed
+2025-11-25 09:51:32 - root - INFO - Scheduler started: rebuild every 5 minutes, sync at 00:00
+2025-11-25 09:51:32 - root - INFO - Starting Flask API on port 1234...
+2025-11-25 09:51:32 - root - INFO - Starting video display...
+2025-11-25 09:51:32 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:1234
+ * Running on http://172.22.245.217:1234
+2025-11-25 09:51:32 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-25 09:51:54 - root - INFO - Stopping video display...
+2025-11-25 09:55:39 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 09:55:39 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 09:55:39 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:55:39 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 09:55:40 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:55:41 - root - INFO - RSA keys loaded successfully
+2025-11-25 09:55:41 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 09:55:41 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 09:55:41 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 09:55:41 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 09:55:41 - root - INFO - Database connection established
+2025-11-25 09:55:41 - root - INFO - Starting 1 video streams...
+2025-11-25 09:55:41 - root - INFO - Starting stream for device 1: Main Area
+2025-11-25 09:55:41 - root - INFO - Database connection closed
+2025-11-25 09:55:41 - root - INFO - Scheduler started: rebuild every 5 minutes, sync at 00:00
+2025-11-25 09:55:41 - root - INFO - Starting Flask API on port 1234...
+2025-11-25 09:55:41 - root - INFO - Starting video display...
+2025-11-25 09:55:41 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:1234
+ * Running on http://172.22.245.217:1234
+2025-11-25 09:55:41 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-25 09:55:43 - root - INFO - Captured unknown: ./captures/Unknown_ID2_20251125_095543.jpg
+2025-11-25 09:55:43 - root - INFO - Captured unknown: ./captures/Unknown_ID3_20251125_095543.jpg
+2025-11-25 09:55:43 - root - INFO - Captured: ./captures/0000000_ID1_20251125_095543.jpg
+2025-11-25 09:56:09 - root - INFO - Stopping video display...
+2025-11-25 10:03:05 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 10:03:05 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 10:03:05 - root - INFO - RSA keys loaded successfully
+2025-11-25 10:03:05 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 10:03:06 - root - INFO - RSA keys loaded successfully
+2025-11-25 10:03:07 - root - INFO - RSA keys loaded successfully
+2025-11-25 10:03:07 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 10:03:07 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 10:03:07 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 10:03:07 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 10:03:07 - root - INFO - Database connection established
+2025-11-25 10:03:07 - root - INFO - Starting 1 video streams...
+2025-11-25 10:03:07 - root - INFO - Starting stream for device 1: Main Area
+2025-11-25 10:03:07 - root - INFO - Database connection closed
+2025-11-25 10:03:07 - root - INFO - Scheduler started: rebuild every 5 minutes, sync at 00:00
+2025-11-25 10:03:07 - root - INFO - Starting Flask API on port 1234...
+2025-11-25 10:03:07 - root - INFO - Starting video display...
+2025-11-25 10:03:07 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:1234
+ * Running on http://172.22.245.217:1234
+2025-11-25 10:03:07 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-25 10:03:09 - root - INFO - Captured: ./captures/0000000_ID1_20251125_100309.jpg
+2025-11-25 10:03:09 - root - INFO - Database connection established
+2025-11-25 10:03:09 - root - ERROR - Query execution failed: invalid input syntax for type integer: "auto1"
+LINE 5: ...', true, '2025-11-25T10:03:09.798309'::timestamp, 'auto1', '...
+                                                             ^
+
+2025-11-25 10:03:09 - root - INFO - Database connection closed
+2025-11-25 10:03:09 - root - ERROR - Error saving incident: invalid input syntax for type integer: "auto1"
+LINE 5: ...', true, '2025-11-25T10:03:09.798309'::timestamp, 'auto1', '...
+                                                             ^
+
+2025-11-25 10:03:09 - root - INFO - Captured unknown: ./captures/Unknown_ID2_20251125_100309.jpg
+2025-11-25 10:03:09 - root - INFO - Database connection established
+2025-11-25 10:03:09 - root - ERROR - Query execution failed: invalid input syntax for type integer: "auto1"
+LINE 5: ...L, NULL, '2025-11-25T10:03:09.812309'::timestamp, 'auto1', '...
+                                                             ^
+
+2025-11-25 10:03:09 - root - INFO - Database connection closed
+2025-11-25 10:03:09 - root - ERROR - Error saving incident: invalid input syntax for type integer: "auto1"
+LINE 5: ...L, NULL, '2025-11-25T10:03:09.812309'::timestamp, 'auto1', '...
+                                                             ^
+
+2025-11-25 10:03:15 - root - INFO - Stopping video display...
+2025-11-25 10:03:38 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 10:03:38 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 10:03:38 - root - INFO - RSA keys loaded successfully
+2025-11-25 10:03:38 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 10:03:39 - root - INFO - RSA keys loaded successfully
+2025-11-25 10:03:40 - root - INFO - RSA keys loaded successfully
+2025-11-25 10:03:40 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 10:03:40 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 10:03:40 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 10:03:40 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 10:03:40 - root - INFO - Database connection established
+2025-11-25 10:03:40 - root - INFO - Starting 1 video streams...
+2025-11-25 10:03:40 - root - INFO - Starting stream for device 1: Main Area
+2025-11-25 10:03:40 - root - INFO - Database connection closed
+2025-11-25 10:03:40 - root - INFO - Scheduler started: rebuild every 5 minutes, sync at 00:00
+2025-11-25 10:03:40 - root - INFO - Starting Flask API on port 1234...
+2025-11-25 10:03:40 - root - INFO - Starting video display...
+2025-11-25 10:03:40 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:1234
+ * Running on http://172.22.245.217:1234
+2025-11-25 10:03:40 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-25 10:03:42 - root - INFO - Captured: ./captures/0000000_ID1_20251125_100342.jpg
+2025-11-25 10:03:42 - root - INFO - Database connection established
+2025-11-25 10:03:42 - root - INFO - Incident saved: 0000000 at device 1
+2025-11-25 10:03:42 - root - INFO - Database connection closed
+2025-11-25 10:03:42 - root - INFO - Captured unknown: ./captures/Unknown_ID2_20251125_100342.jpg
+2025-11-25 10:03:42 - root - INFO - Database connection established
+2025-11-25 10:03:42 - root - INFO - Incident saved: Unknown at device 1
+2025-11-25 10:03:42 - root - INFO - Database connection closed
+2025-11-25 10:03:42 - root - INFO - Captured unknown: ./captures/Unknown_ID1_20251125_100342.jpg
+2025-11-25 10:03:42 - root - INFO - Database connection established
+2025-11-25 10:03:42 - root - INFO - Incident saved: Unknown at device 1
+2025-11-25 10:03:42 - root - INFO - Database connection closed
+2025-11-25 10:04:21 - root - INFO - Stopping video display...
+2025-11-25 10:07:41 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 10:07:41 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 10:07:41 - root - INFO - RSA keys loaded successfully
+2025-11-25 10:07:41 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 10:07:41 - root - INFO - RSA keys loaded successfully
+2025-11-25 10:07:43 - root - INFO - RSA keys loaded successfully
+2025-11-25 10:07:43 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 10:07:43 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 10:07:43 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 10:07:43 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 10:07:43 - root - INFO - Database connection established
+2025-11-25 10:07:43 - root - INFO - Starting 1 video streams...
+2025-11-25 10:07:43 - root - INFO - Starting stream for device 1: Main Area
+2025-11-25 10:07:43 - root - INFO - Database connection closed
+2025-11-25 10:07:43 - root - INFO - Scheduler started: rebuild every 5 minutes, sync at 00:00
+2025-11-25 10:07:43 - root - INFO - Starting Flask API on port 1234...
+2025-11-25 10:07:43 - root - INFO - Starting video display...
+2025-11-25 10:07:43 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:1234
+ * Running on http://172.22.245.217:1234
+2025-11-25 10:07:43 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-25 10:07:48 - root - INFO - Database connection established
+2025-11-25 10:07:48 - root - INFO - Database connection closed
+2025-11-25 10:07:49 - root - INFO - Database connection established
+2025-11-25 10:07:49 - root - INFO - Database connection closed
+2025-11-25 10:08:17 - root - INFO - Stopping video display...
+2025-11-25 10:08:58 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 10:08:58 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 10:08:59 - root - INFO - RSA keys loaded successfully
+2025-11-25 10:08:59 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 10:08:59 - root - INFO - RSA keys loaded successfully
+2025-11-25 10:09:00 - root - INFO - RSA keys loaded successfully
+2025-11-25 10:09:00 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 10:09:00 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 10:09:00 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 10:09:00 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 10:09:00 - root - INFO - Database connection established
+2025-11-25 10:09:00 - root - INFO - Starting 1 video streams...
+2025-11-25 10:09:00 - root - INFO - Starting stream for device 1: Main Area
+2025-11-25 10:09:00 - root - INFO - Database connection closed
+2025-11-25 10:09:00 - root - INFO - Scheduler started: rebuild every 5 minutes, sync at 00:00
+2025-11-25 10:09:00 - root - INFO - Starting Flask API on port 1234...
+2025-11-25 10:09:00 - root - INFO - Starting video display...
+2025-11-25 10:09:00 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:1234
+ * Running on http://172.22.245.217:1234
+2025-11-25 10:09:00 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-25 10:09:02 - root - INFO - Database connection established
+2025-11-25 10:09:02 - root - INFO - Database connection closed
+2025-11-25 10:09:23 - root - INFO - Database connection established
+2025-11-25 10:09:23 - root - INFO - Database connection closed
+2025-11-25 10:09:25 - root - INFO - Database connection established
+2025-11-25 10:09:25 - root - INFO - Database connection closed
+2025-11-25 10:09:27 - root - INFO - Stopping video display...
+2025-11-25 10:09:58 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 10:09:58 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 10:09:58 - root - INFO - RSA keys loaded successfully
+2025-11-25 10:09:58 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 10:09:59 - root - INFO - RSA keys loaded successfully
+2025-11-25 10:10:00 - root - INFO - RSA keys loaded successfully
+2025-11-25 10:10:00 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 10:10:00 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 10:10:00 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 10:10:01 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 10:10:01 - root - INFO - Database connection established
+2025-11-25 10:10:01 - root - INFO - Starting 1 video streams...
+2025-11-25 10:10:01 - root - INFO - Starting stream for device 1: Main Area
+2025-11-25 10:10:01 - root - INFO - Database connection closed
+2025-11-25 10:10:01 - root - INFO - Scheduler started: rebuild every 5 minutes, sync at 00:00
+2025-11-25 10:10:01 - root - INFO - Starting Flask API on port 1234...
+2025-11-25 10:10:01 - root - INFO - Starting video display...
+2025-11-25 10:10:01 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:1234
+ * Running on http://172.22.245.217:1234
+2025-11-25 10:10:01 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-25 10:10:03 - root - INFO - Database connection established
+2025-11-25 10:10:03 - root - INFO - Database connection closed
+2025-11-25 10:10:11 - root - INFO - Stopping video display...
+2025-11-25 10:11:06 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 10:11:06 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 10:11:06 - root - INFO - RSA keys loaded successfully
+2025-11-25 10:11:06 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 10:11:06 - root - INFO - RSA keys loaded successfully
+2025-11-25 10:11:08 - root - INFO - RSA keys loaded successfully
+2025-11-25 10:11:08 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 10:11:08 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 10:11:08 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 10:11:08 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 10:11:08 - root - INFO - Database connection established
+2025-11-25 10:11:08 - root - INFO - Starting 1 video streams...
+2025-11-25 10:11:08 - root - INFO - Starting stream for device 1: Main Area
+2025-11-25 10:11:08 - root - INFO - Database connection closed
+2025-11-25 10:11:08 - root - INFO - Scheduler started: rebuild every 5 minutes, sync at 00:00
+2025-11-25 10:11:08 - root - INFO - Starting Flask API on port 1234...
+2025-11-25 10:11:08 - root - INFO - Starting video display...
+2025-11-25 10:11:08 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:1234
+ * Running on http://172.22.245.217:1234
+2025-11-25 10:11:08 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-25 10:11:10 - root - ERROR - Error processing frame for device 1: local variable 'person_boxes' referenced before assignment
+2025-11-25 10:11:10 - root - INFO - Database connection established
+2025-11-25 10:11:10 - root - INFO - Database connection closed
+2025-11-25 10:11:10 - root - ERROR - Error processing frame for device 1: local variable 'person_boxes' referenced before assignment
+2025-11-25 10:11:11 - root - ERROR - Error processing frame for device 1: local variable 'person_boxes' referenced before assignment
+2025-11-25 10:11:11 - root - ERROR - Error processing frame for device 1: local variable 'person_boxes' referenced before assignment
+2025-11-25 10:11:12 - root - ERROR - Error processing frame for device 1: local variable 'person_boxes' referenced before assignment
+2025-11-25 10:11:12 - root - ERROR - Error processing frame for device 1: local variable 'person_boxes' referenced before assignment
+2025-11-25 10:11:13 - root - ERROR - Error processing frame for device 1: local variable 'person_boxes' referenced before assignment
+2025-11-25 10:11:13 - root - ERROR - Error processing frame for device 1: local variable 'person_boxes' referenced before assignment
+2025-11-25 10:11:14 - root - ERROR - Error processing frame for device 1: local variable 'person_boxes' referenced before assignment
+2025-11-25 10:11:14 - root - ERROR - Error processing frame for device 1: local variable 'person_boxes' referenced before assignment
+2025-11-25 10:11:15 - root - ERROR - Error processing frame for device 1: local variable 'person_boxes' referenced before assignment
+2025-11-25 10:11:15 - root - ERROR - Error processing frame for device 1: local variable 'person_boxes' referenced before assignment
+2025-11-25 10:11:16 - root - ERROR - Error processing frame for device 1: local variable 'person_boxes' referenced before assignment
+2025-11-25 10:11:16 - root - ERROR - Error processing frame for device 1: local variable 'person_boxes' referenced before assignment
+2025-11-25 10:11:17 - root - ERROR - Error processing frame for device 1: local variable 'person_boxes' referenced before assignment
+2025-11-25 10:11:17 - root - ERROR - Error processing frame for device 1: local variable 'person_boxes' referenced before assignment
+2025-11-25 10:11:18 - root - ERROR - Error processing frame for device 1: local variable 'person_boxes' referenced before assignment
+2025-11-25 10:11:18 - root - ERROR - Error processing frame for device 1: local variable 'person_boxes' referenced before assignment
+2025-11-25 10:11:22 - root - ERROR - Error processing frame for device 1: local variable 'person_boxes' referenced before assignment
+2025-11-25 10:11:23 - root - ERROR - Error processing frame for device 1: local variable 'person_boxes' referenced before assignment
+2025-11-25 10:11:23 - root - INFO - Stopping video display...
+2025-11-25 10:17:11 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 10:17:11 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 10:17:11 - root - INFO - RSA keys loaded successfully
+2025-11-25 10:17:11 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 10:17:11 - root - INFO - RSA keys loaded successfully
+2025-11-25 10:17:13 - root - INFO - RSA keys loaded successfully
+2025-11-25 10:17:13 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 10:17:13 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 10:17:13 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 10:17:13 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 10:17:13 - root - INFO - Database connection established
+2025-11-25 10:17:13 - root - INFO - Starting 1 video streams...
+2025-11-25 10:17:13 - root - INFO - Starting stream for device 1: Main Area
+2025-11-25 10:17:13 - root - INFO - Database connection closed
+2025-11-25 10:17:13 - root - INFO - Scheduler started: rebuild every 5 minutes, sync at 00:00
+2025-11-25 10:17:13 - root - INFO - Starting Flask API on port 1234...
+2025-11-25 10:17:13 - root - INFO - Starting video display...
+2025-11-25 10:17:13 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:1234
+ * Running on http://172.22.245.217:1234
+2025-11-25 10:17:13 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-25 10:17:15 - root - INFO - Person 1 entered at device 1
+2025-11-25 10:17:15 - root - INFO - Person 2 entered at device 1
+2025-11-25 10:17:15 - root - INFO - Captured: 0000000 at device 1
+2025-11-25 10:17:15 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:15 - root - INFO - Database connection established
+2025-11-25 10:17:15 - root - INFO - Database connection closed
+2025-11-25 10:17:15 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:16 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:16 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:16 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:20 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:21 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:21 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:21 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:22 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:22 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:23 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:23 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:23 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:24 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:24 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:24 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:25 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:25 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:25 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:26 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:26 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:27 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:27 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:27 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:28 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:28 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:28 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:29 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:29 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:30 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:30 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:30 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:31 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:31 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:31 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:32 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:32 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:32 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:33 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:33 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:34 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:34 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:35 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:35 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:35 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:36 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:36 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:37 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:37 - root - WARNING - PPE violation at device 1: ['helmet']
+2025-11-25 10:17:37 - root - INFO - Stopping video display...
+2025-11-25 14:27:16 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 14:27:16 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 14:27:16 - root - INFO - RSA keys loaded successfully
+2025-11-25 14:27:16 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 14:27:17 - root - INFO - RSA keys loaded successfully
+2025-11-25 14:27:20 - root - INFO - RSA keys loaded successfully
+2025-11-25 14:27:20 - root - INFO - Loaded FAISS index from file with 1 faces
+2025-11-25 14:27:20 - models.arcface - INFO - Initializing ArcFace model from ./weights/w600k_mbf.onnx
+2025-11-25 14:27:20 - models.arcface - INFO - Successfully initialized face encoder from ./weights/w600k_mbf.onnx (embedding size: 512)
+2025-11-25 14:27:20 - root - INFO - PPE Detector initialized with model: ./weights/best.pt
+2025-11-25 14:27:20 - root - INFO - Database connection established
+2025-11-25 14:27:20 - root - INFO - Starting 1 video streams...
+2025-11-25 14:27:20 - root - INFO - Starting stream for device 1: Main Area
+2025-11-25 14:27:20 - root - INFO - Database connection closed
+2025-11-25 14:27:20 - root - INFO - Scheduler started: rebuild every 5 minutes, sync at 00:00
+2025-11-25 14:27:20 - root - INFO - Starting Flask API on port 1234...
+2025-11-25 14:27:20 - root - INFO - Starting video display...
+2025-11-25 14:27:20 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:1234
+ * Running on http://172.22.245.217:1234
+2025-11-25 14:27:20 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-25 14:27:23 - root - INFO - Captured: ./captures/0000000_ID1_20251125_142723.jpg
+2025-11-25 14:27:23 - root - INFO - Database connection established
+2025-11-25 14:27:23 - root - INFO - Incident saved: 0000000 at device 1
+2025-11-25 14:27:23 - root - INFO - Database connection closed
+2025-11-25 14:27:37 - root - INFO - Stopping video display...
